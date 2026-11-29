@@ -5951,10 +5951,10 @@
       {
         "stage": 2,
         "doneAt": "2026-11-28T14:02:53.301Z",
-        "planned": "2026-11-28",
-        "actualDone": true,
         "missed": false,
-        "missedAt": null
+        "planned": "2026-11-28",
+        "missedAt": null,
+        "actualDone": true
       },
       {
         "stage": 3,

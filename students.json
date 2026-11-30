@@ -77,14 +77,21 @@
       "cls_1780310095581_j36rd5"
     ],
     "pageCode": "uhytagv8njqs",
-    "parentPhone": "",
+    "parentPhone": "010-6309-2155",
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-6236-2155",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true
+    "showCompletionRate": true,
+    "classHistory": [
+      {
+        "classId": "cls_1780310095581_j36rd5",
+        "from": "",
+        "to": null
+      }
+    ]
   },
   {
     "id": "s_1777547014208_7l30nn",

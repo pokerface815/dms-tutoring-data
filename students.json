@@ -842,7 +842,14 @@
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true
+    "showCompletionRate": true,
+    "classHistory": [
+      {
+        "classId": "cls_1780310019938_5xpe6o",
+        "from": "",
+        "to": null
+      }
+    ]
   },
   {
     "id": "s_1783476674835_bt1qix",

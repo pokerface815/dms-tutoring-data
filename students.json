@@ -1269,5 +1269,28 @@
     "showNoteStages": true,
     "showTestResults": true,
     "showCompletionRate": true
+  },
+  {
+    "id": "s_1796024689212_wvwzin",
+    "name": "김연주",
+    "school": "지산중",
+    "grade": "중3",
+    "classes": [],
+    "memo": "",
+    "days": [
+      "월",
+      "수",
+      "금"
+    ],
+    "studentPhone": "010-4642-6848",
+    "parentPhone": "010-6309-6848",
+    "notifyStudent": true,
+    "notifyParent": true,
+    "showCompletionRate": true,
+    "showTestResults": true,
+    "showNoteStages": true,
+    "showMakeNote": true,
+    "pageCode": "esqswvzhpezk",
+    "classHistory": []
   }
 ]

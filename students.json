@@ -120,14 +120,21 @@
       "cls_1780310095581_j36rd5"
     ],
     "pageCode": "86wtsdncpk8h",
-    "parentPhone": "",
+    "parentPhone": "010-3715-2591",
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-8312-2591",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true
+    "showCompletionRate": true,
+    "classHistory": [
+      {
+        "classId": "cls_1780310095581_j36rd5",
+        "from": "",
+        "to": null
+      }
+    ]
   },
   {
     "id": "s_1777547047005_uo92w5",

@@ -48,14 +48,21 @@
       "cls_1780310095581_j36rd5"
     ],
     "pageCode": "qsepzrq8kdtq",
-    "parentPhone": "",
+    "parentPhone": "010-3823-7708",
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-2585-7708",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true
+    "showCompletionRate": true,
+    "classHistory": [
+      {
+        "classId": "cls_1780310095581_j36rd5",
+        "from": "",
+        "to": null
+      }
+    ]
   },
   {
     "id": "s_1777546978791_hsee5a",

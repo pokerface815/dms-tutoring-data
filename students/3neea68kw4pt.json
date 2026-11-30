@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T14:03:28.007Z",
+  "generatedAt": "2026-11-30T07:44:54.527Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -513,12 +513,12 @@
       "FNL671dXsGI": {
         "lectureId": "lec_mqks8brpdcl",
         "videoTitle": "8~12쪽 거듭제곱과 거듭제곱근",
-        "watchedSec": 158,
+        "watchedSec": 183,
         "durationSec": 2646,
-        "lastPosition": 158,
+        "lastPosition": 183,
         "lectureTitle": "대수 개념+유형 (26년 1월 ~ )_완강",
-        "sessionCount": 1,
-        "lastWatchedAt": "2026-07-10T13:28:56.031Z"
+        "sessionCount": 2,
+        "lastWatchedAt": "2026-11-30T05:26:07.675Z"
       },
       "Fqe7TRl46mA": {
         "lectureId": "lec_mqkscmibfht",
@@ -624,6 +624,9 @@
       },
       "2026-07-13": {
         "bDNSxRCdNRY": 2
+      },
+      "2026-11-30": {
+        "FNL671dXsGI": 25
       }
     }
   },
@@ -687,8 +690,8 @@
     "total": 0,
     "done": 0,
     "percent": 0,
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-29"
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-06"
   },
   "teacherConfirms": {
     "a_1794106477856_k97wue__1": {

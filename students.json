@@ -215,14 +215,21 @@
     ],
     "flagged": false,
     "pageCode": "y8jkzjbpkmfh",
-    "parentPhone": "",
+    "parentPhone": "010-9304-2159",
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-2127-2159",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true
+    "showCompletionRate": true,
+    "classHistory": [
+      {
+        "classId": "cls_1780310061018_vay6zf",
+        "from": "",
+        "to": null
+      }
+    ]
   },
   {
     "id": "s_1778402500926_7fxigp",

@@ -1,0 +1,21 @@
+{
+  "id": "ann_mx2zhwr1gdi4",
+  "sentAt": "2026-11-30T17:06:37.921425+09:00",
+  "target": "both",
+  "message": "(페이지 링크 발송)",
+  "dry_run": false,
+  "results": [
+    {
+      "name": "김연주",
+      "type": "student",
+      "ok": true
+    },
+    {
+      "name": "김연주",
+      "type": "parent",
+      "ok": true
+    }
+  ],
+  "okCount": 2,
+  "failCount": 0
+}

@@ -5884,9 +5884,11 @@
       },
       {
         "stage": 3,
-        "doneAt": null,
+        "doneAt": "2026-11-30T12:32:59.449Z",
         "planned": "2026-11-30",
-        "actualDone": false
+        "actualDone": true,
+        "missed": false,
+        "missedAt": null
       }
     ],
     "createdAt": "2026-11-23T14:54:55.450Z",
@@ -5965,5 +5967,15 @@
     ],
     "createdAt": "2026-11-26T11:09:28.243Z",
     "studentId": "s_1790074374851_96xx1y"
+  },
+  {
+    "id": "task_1796041975424_i0pwjp",
+    "type": "task",
+    "studentId": "s_1790074374851_96xx1y",
+    "title": "프린트 오답 마무리",
+    "dueDate": "2026-12-01",
+    "assignedAt": "2026-11-30T12:32:55.424Z",
+    "batchId": "t_mx390pkw",
+    "repeat": null
   }
 ]

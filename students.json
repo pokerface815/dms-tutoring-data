@@ -345,20 +345,20 @@
     ],
     "pageCode": "h4257zsksm3h",
     "parentPhone": "010-3974-0801",
+    "classHistory": [
+      {
+        "to": null,
+        "from": "",
+        "classId": "cls_1780310095581_j36rd5"
+      }
+    ],
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-7654-9592",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true,
-    "classHistory": [
-      {
-        "classId": "cls_1780310095581_j36rd5",
-        "from": "",
-        "to": null
-      }
-    ]
+    "showCompletionRate": true
   },
   {
     "id": "s_1778768401651_7hlihp",
@@ -765,20 +765,20 @@
     ],
     "pageCode": "jh4b29p5qwtn",
     "parentPhone": "010-4496-0579",
+    "classHistory": [
+      {
+        "to": null,
+        "from": "",
+        "classId": "cls_1780310095581_j36rd5"
+      }
+    ],
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-4092-0577",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true,
-    "classHistory": [
-      {
-        "classId": "cls_1780310095581_j36rd5",
-        "from": "",
-        "to": null
-      }
-    ]
+    "showCompletionRate": true
   },
   {
     "id": "s_1780825552050_3a3ma5",

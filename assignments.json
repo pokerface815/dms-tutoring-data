@@ -5380,9 +5380,11 @@
       },
       {
         "stage": 4,
-        "doneAt": null,
+        "doneAt": "2026-12-01T13:25:10.938Z",
         "planned": "2026-12-01",
-        "actualDone": false
+        "actualDone": true,
+        "missed": false,
+        "missedAt": null
       }
     ],
     "createdAt": "2026-11-09T15:01:43.461Z",

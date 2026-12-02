@@ -481,14 +481,21 @@
       "cls_1780310061018_vay6zf"
     ],
     "pageCode": "a7xfuxvp5x9c",
-    "parentPhone": "",
+    "parentPhone": "010-5058-9746",
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-6227-9746",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true
+    "showCompletionRate": true,
+    "classHistory": [
+      {
+        "classId": "cls_1780310061018_vay6zf",
+        "from": "",
+        "to": null
+      }
+    ]
   },
   {
     "id": "s_1779948611035_qbdt5h",

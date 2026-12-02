@@ -933,7 +933,14 @@
       "cls_1780310019938_5xpe6o"
     ],
     "pageCode": "3jf965xekz3a",
-    "parentPhone": "",
+    "parentPhone": "010-6627-1487",
+    "classHistory": [
+      {
+        "to": null,
+        "from": "",
+        "classId": "cls_1780310019938_5xpe6o"
+      }
+    ],
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-6660-1487",

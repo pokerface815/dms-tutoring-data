@@ -5979,5 +5979,15 @@
     "dueDate": "2026-12-01",
     "studentId": "s_1790074374851_96xx1y",
     "assignedAt": "2026-11-30T12:32:55.424Z"
+  },
+  {
+    "id": "task_1796212033132_dgicl1",
+    "type": "task",
+    "studentId": "s_1795685308557_y6l5pv",
+    "title": "프린트 오답 하기",
+    "dueDate": "2026-12-03",
+    "assignedAt": "2026-12-02T11:47:13.132Z",
+    "batchId": "t_mx629my4",
+    "repeat": null
   }
 ]

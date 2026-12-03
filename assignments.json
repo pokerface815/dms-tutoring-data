@@ -5124,5 +5124,39 @@
     "assignedAt": "2026-12-03T16:32:38.809Z",
     "batchId": "t_mx7rwjvd",
     "repeat": null
+  },
+  {
+    "id": "a_1796320737791_dgpy9u",
+    "noteId": "note_1796320716107_fidypz",
+    "noteName": "문대승_12월 3일 오답노트",
+    "studentId": "s_1780190418387_a11waf",
+    "subject": "미적분Ⅰ",
+    "schedule": [
+      {
+        "stage": 1,
+        "planned": "2026-12-04",
+        "actualDone": false,
+        "doneAt": null
+      },
+      {
+        "stage": 2,
+        "planned": "2026-12-06",
+        "actualDone": false,
+        "doneAt": null
+      },
+      {
+        "stage": 3,
+        "planned": "2026-12-11",
+        "actualDone": false,
+        "doneAt": null
+      },
+      {
+        "stage": 4,
+        "planned": "2026-12-25",
+        "actualDone": false,
+        "doneAt": null
+      }
+    ],
+    "createdAt": "2026-12-03T17:58:57.791Z"
   }
 ]

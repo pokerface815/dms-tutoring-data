@@ -272,40 +272,6 @@
     "studentId": "s_1778638262495_alq1jg"
   },
   {
-    "id": "a_1778849161316_nahing",
-    "noteId": "note_1778768355801_12n0lr",
-    "subject": "대수",
-    "noteName": "김현민_자이스토리_삼각함수의 그래프( ~F165)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-17T08:09:11.834Z",
-        "planned": "2026-05-16",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-18T12:46:24.565Z",
-        "planned": "2026-05-18",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-23T12:48:02.631Z",
-        "planned": "2026-05-23",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-06T12:01:30.494Z",
-        "planned": "2026-06-06",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-15T12:46:01.316Z",
-    "studentId": "s_1778768401651_7hlihp"
-  },
-  {
     "id": "a_1778849252765_2tk887",
     "noteId": "note_1778848237871_3wph7e",
     "subject": "대수",
@@ -1392,28 +1358,6 @@
     "assignedAt": "2026-06-01T10:52:52.383Z"
   },
   {
-    "id": "task_1780314584317_h8eaq9",
-    "type": "task",
-    "title": "프린트 101쪽까지 마무리 해오기",
-    "repeat": null,
-    "batchId": "t_mpv5c4xp",
-    "dueDate": "2026-06-05",
-    "studentId": "s_1780314459772_slkq6q",
-    "assignedAt": "2026-06-01T11:49:44.317Z",
-    "fromLesson": "lesson_1780314584317_0av73m"
-  },
-  {
-    "id": "task_1780314584317_shnpdd",
-    "type": "task",
-    "title": "프린트 101쪽까지 마무리 해오기",
-    "repeat": null,
-    "batchId": "t_mpv5c4xp",
-    "dueDate": "2026-06-05",
-    "studentId": "s_1780314459772_u5kn1l",
-    "assignedAt": "2026-06-01T11:49:44.317Z",
-    "fromLesson": "lesson_1780314584317_0av73m"
-  },
-  {
     "id": "task_1780314584317_ao58ty",
     "type": "task",
     "title": "프린트 101쪽까지 마무리 해오기",
@@ -1421,28 +1365,6 @@
     "batchId": "t_mpv5c4xp",
     "dueDate": "2026-06-05",
     "studentId": "s_1780314459772_frngyj",
-    "assignedAt": "2026-06-01T11:49:44.317Z",
-    "fromLesson": "lesson_1780314584317_0av73m"
-  },
-  {
-    "id": "task_1780314584317_bcrtk9",
-    "type": "task",
-    "title": "프린트 101쪽까지 마무리 해오기",
-    "repeat": null,
-    "batchId": "t_mpv5c4xp",
-    "dueDate": "2026-06-05",
-    "studentId": "s_1780314459772_jsjhe4",
-    "assignedAt": "2026-06-01T11:49:44.317Z",
-    "fromLesson": "lesson_1780314584317_0av73m"
-  },
-  {
-    "id": "task_1780314584317_0z59rx",
-    "type": "task",
-    "title": "프린트 101쪽까지 마무리 해오기",
-    "repeat": null,
-    "batchId": "t_mpv5c4xp",
-    "dueDate": "2026-06-05",
-    "studentId": "s_1780314459772_hl9biz",
     "assignedAt": "2026-06-01T11:49:44.317Z",
     "fromLesson": "lesson_1780314584317_0av73m"
   },
@@ -1752,38 +1674,6 @@
     "assignedAt": "2026-06-07T11:53:58.420Z"
   },
   {
-    "id": "task_1780833488960_0g2lyw",
-    "type": "task",
-    "title": "오답노트 만들 문제 보내고, 수요일에 찾아가기",
-    "repeat": null,
-    "batchId": "t_mq3qa2bk",
-    "dueDate": "2026-06-09",
-    "studentId": "s_1780833414231_dup17p",
-    "assignedAt": "2026-06-07T11:58:08.960Z"
-  },
-  {
-    "id": "task_1780907008277_n4ky01",
-    "type": "task",
-    "title": "교과서 변형문제 남은 부분 풀이 및 오답에 대한 쌍둥이 문제 풀이",
-    "repeat": null,
-    "batchId": "t_mq4y1u6t",
-    "dueDate": "2026-06-10",
-    "studentId": "s_1780314459772_slkq6q",
-    "assignedAt": "2026-06-08T08:23:28.277Z",
-    "fromLesson": "lesson_1780907008277_7dgplb"
-  },
-  {
-    "id": "task_1780907008277_yujtny",
-    "type": "task",
-    "title": "교과서 변형문제 남은 부분 풀이 및 오답에 대한 쌍둥이 문제 풀이",
-    "repeat": null,
-    "batchId": "t_mq4y1u6t",
-    "dueDate": "2026-06-10",
-    "studentId": "s_1780314459772_u5kn1l",
-    "assignedAt": "2026-06-08T08:23:28.277Z",
-    "fromLesson": "lesson_1780907008277_7dgplb"
-  },
-  {
     "id": "task_1780907008277_xdhiu7",
     "type": "task",
     "title": "교과서 변형문제 남은 부분 풀이 및 오답에 대한 쌍둥이 문제 풀이",
@@ -1791,28 +1681,6 @@
     "batchId": "t_mq4y1u6t",
     "dueDate": "2026-06-10",
     "studentId": "s_1780314459772_frngyj",
-    "assignedAt": "2026-06-08T08:23:28.277Z",
-    "fromLesson": "lesson_1780907008277_7dgplb"
-  },
-  {
-    "id": "task_1780907008277_1hqz7u",
-    "type": "task",
-    "title": "교과서 변형문제 남은 부분 풀이 및 오답에 대한 쌍둥이 문제 풀이",
-    "repeat": null,
-    "batchId": "t_mq4y1u6t",
-    "dueDate": "2026-06-10",
-    "studentId": "s_1780314459772_jsjhe4",
-    "assignedAt": "2026-06-08T08:23:28.277Z",
-    "fromLesson": "lesson_1780907008277_7dgplb"
-  },
-  {
-    "id": "task_1780907008277_ashqeo",
-    "type": "task",
-    "title": "교과서 변형문제 남은 부분 풀이 및 오답에 대한 쌍둥이 문제 풀이",
-    "repeat": null,
-    "batchId": "t_mq4y1u6t",
-    "dueDate": "2026-06-10",
-    "studentId": "s_1780314459772_hl9biz",
     "assignedAt": "2026-06-08T08:23:28.277Z",
     "fromLesson": "lesson_1780907008277_7dgplb"
   },
@@ -2888,94 +2756,6 @@
     "templateId": "tpl_msii1jytso0e"
   },
   {
-    "id": "task_1786083747183_uq339a",
-    "type": "task",
-    "title": "쎈 공수1 매일 1장씩 풀기(더 풀어도 됨^^)(제출일 8/11(화))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msik5bhq57rt_2026-08-11",
-    "dueDate": "2026-08-11",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:22:27.183Z",
-    "templateId": "tpl_msik5bhq57rt"
-  },
-  {
-    "id": "task_1786083747183_0qybmu",
-    "type": "task",
-    "title": "쎈 공수1 매일 1장씩 풀기(더 풀어도 됨^^)(제출일 8/13(목))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msik5bhq57rt_2026-08-13",
-    "dueDate": "2026-08-13",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:22:27.183Z",
-    "templateId": "tpl_msik5bhq57rt"
-  },
-  {
-    "id": "task_1786083747183_oy0gn5",
-    "type": "task",
-    "title": "쎈 공수1 매일 1장씩 풀기(더 풀어도 됨^^)(제출일 8/18(화))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msik5bhq57rt_2026-08-18",
-    "dueDate": "2026-08-18",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:22:27.183Z",
-    "templateId": "tpl_msik5bhq57rt"
-  },
-  {
-    "id": "task_1786083747183_fz38ib",
-    "type": "task",
-    "title": "쎈 공수1 매일 1장씩 풀기(더 풀어도 됨^^)(제출일 8/20(목))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msik5bhq57rt_2026-08-20",
-    "dueDate": "2026-08-20",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:22:27.183Z",
-    "templateId": "tpl_msik5bhq57rt"
-  },
-  {
-    "id": "task_1786084151694_hangm0",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/8(토))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-08",
-    "dueDate": "2026-08-08",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:29:11.694Z",
-    "templateId": "tpl_msikdzm6sssq"
-  },
-  {
-    "id": "task_1786084151694_goxe85",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/9(일))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-09",
-    "dueDate": "2026-08-09",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:29:11.694Z",
-    "templateId": "tpl_msikdzm6sssq"
-  },
-  {
-    "id": "task_1786084151694_l0nysc",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/15(토))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-15",
-    "dueDate": "2026-08-15",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:29:11.694Z",
-    "templateId": "tpl_msikdzm6sssq"
-  },
-  {
-    "id": "task_1786084151694_bovfxx",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/16(일))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-16",
-    "dueDate": "2026-08-16",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T06:29:11.694Z",
-    "templateId": "tpl_msikdzm6sssq"
-  },
-  {
     "id": "task_1786115074362_1dw7c1",
     "type": "task",
     "title": "RPM 공통수학1 매일 2장씩(제출일 8/22(토))",
@@ -2985,28 +2765,6 @@
     "studentId": "s_1779948611035_qbdt5h",
     "assignedAt": "2026-08-07T15:04:34.362Z",
     "templateId": "tpl_msii1jytso0e"
-  },
-  {
-    "id": "task_1786115074362_f255hn",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/22(토))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-22",
-    "dueDate": "2026-08-22",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-07T15:04:34.362Z",
-    "templateId": "tpl_msikdzm6sssq"
-  },
-  {
-    "id": "task_1786265760643_dwxzvi",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/23(일))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-23",
-    "dueDate": "2026-08-23",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-09T08:56:00.643Z",
-    "templateId": "tpl_msikdzm6sssq"
   },
   {
     "id": "task_1786324937145_8aed6f",
@@ -3042,17 +2800,6 @@
     "templateId": "tpl_msii1jytso0e"
   },
   {
-    "id": "task_1786424522089_7opvm9",
-    "type": "task",
-    "title": "쎈 공수1 매일 1장씩 풀기(더 풀어도 됨^^)(제출일 8/25(화))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msik5bhq57rt_2026-08-25",
-    "dueDate": "2026-08-25",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-11T05:02:02.089Z",
-    "templateId": "tpl_msik5bhq57rt"
-  },
-  {
     "id": "task_1786539510615_g73cep",
     "type": "task",
     "title": "수업 중 질문한 문제들 다시 풀어보기 + 학교 부교재 풀어오기",
@@ -3075,17 +2822,6 @@
     "templateId": "tpl_msii1jytso0e"
   },
   {
-    "id": "task_1786556072731_py0j5w",
-    "type": "task",
-    "title": "쎈 공수1 매일 1장씩 풀기(더 풀어도 됨^^)(제출일 8/27(목))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msik5bhq57rt_2026-08-27",
-    "dueDate": "2026-08-27",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-12T17:34:32.731Z",
-    "templateId": "tpl_msik5bhq57rt"
-  },
-  {
     "id": "task_1787561854525_5cj4cd",
     "type": "task",
     "title": "RPM 공통수학1 매일 2장씩(제출일 8/29(토))",
@@ -3095,28 +2831,6 @@
     "studentId": "s_1779948611035_qbdt5h",
     "assignedAt": "2026-08-24T08:57:34.525Z",
     "templateId": "tpl_msii1jytso0e"
-  },
-  {
-    "id": "task_1787561854526_8xqzvq",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/29(토))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-29",
-    "dueDate": "2026-08-29",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-24T08:57:34.526Z",
-    "templateId": "tpl_msikdzm6sssq"
-  },
-  {
-    "id": "task_1787561854526_5djosw",
-    "type": "task",
-    "title": "공수2 강의 영상 보기(제출일 8/30(일))",
-    "repeat": null,
-    "batchId": "tplbatch_tpl_msikdzm6sssq_2026-08-30",
-    "dueDate": "2026-08-30",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-08-24T08:57:34.526Z",
-    "templateId": "tpl_msikdzm6sssq"
   },
   {
     "id": "task_1786704663348_ih9woj",
@@ -3793,48 +3507,6 @@
     "studentId": "s_1777546951753_p3pskl"
   },
   {
-    "id": "a_1788946800992_5oo75w",
-    "noteId": "note_1788946789317_jl7uv4",
-    "subject": "공통수학2",
-    "noteName": "박하윤_개념+유형 유형편_도형의 방정식",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-10T00:15:20.913Z",
-        "missed": false,
-        "planned": "2026-09-09",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-11T11:24:08.061Z",
-        "missed": false,
-        "planned": "2026-09-11",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-16T14:09:59.960Z",
-        "missed": false,
-        "planned": "2026-09-16",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-09-30T12:05:36.075Z",
-        "missed": false,
-        "planned": "2026-09-30",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-09T09:40:00.992Z",
-    "studentId": "s_1783741551628_vw0d5m"
-  },
-  {
     "id": "a_1788961176656_e4y6lf",
     "noteId": "note_1788961162609_d0vk7a",
     "subject": "미적분Ⅰ",
@@ -3903,82 +3575,6 @@
     "studentId": "s_1777546978791_hsee5a"
   },
   {
-    "id": "a_1789185294792_cko2vx",
-    "noteId": "note_1789185287647_ylxkhs",
-    "subject": "공통수학2",
-    "noteName": "남옥빈_개념루트_원의 방정식(~275번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-12T17:45:34.447Z",
-        "missed": false,
-        "planned": "2026-09-12",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-14T13:02:32.063Z",
-        "missed": false,
-        "planned": "2026-09-14",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-19T08:00:38.568Z",
-        "missed": false,
-        "planned": "2026-09-19",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-10-03T08:38:47.568Z",
-        "missed": false,
-        "planned": "2026-10-03",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-12T03:54:54.792Z",
-    "studentId": "s_1784950950171_2ycwdo"
-  },
-  {
-    "id": "a_1789193615243_v0x9mk",
-    "noteId": "note_1789193588155_7r7hie",
-    "subject": "미적분Ⅰ",
-    "noteName": "국보민_개념루트_미분계수와 도함수(~210번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-12T17:45:35.443Z",
-        "missed": false,
-        "planned": "2026-09-12",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-14T13:02:32.985Z",
-        "missed": false,
-        "planned": "2026-09-14",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-19T08:00:39.169Z",
-        "missed": false,
-        "planned": "2026-09-19",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-12T06:13:35.243Z",
-    "studentId": "s_1780833414231_dup17p"
-  },
-  {
     "id": "a_1789199343191_m43ppu",
     "noteId": "note_1789199295309_m7nsyl",
     "subject": "미적분Ⅰ",
@@ -4011,48 +3607,6 @@
     ],
     "createdAt": "2026-09-12T07:49:03.191Z",
     "studentId": "s_1778849219765_v88lqq"
-  },
-  {
-    "id": "a_1789274491474_diqj0s",
-    "noteId": "note_1789274483283_bswx2l",
-    "subject": "공통수학2",
-    "noteName": "조한결_개념루트_직선의 방정식(~106번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-13T08:31:47.810Z",
-        "missed": false,
-        "planned": "2026-09-13",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-15T17:19:06.193Z",
-        "missed": false,
-        "planned": "2026-09-15",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-20T09:54:23.779Z",
-        "missed": false,
-        "planned": "2026-09-20",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-10-04T16:27:40.352Z",
-        "missed": false,
-        "planned": "2026-10-04",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-13T04:41:31.474Z",
-    "studentId": "s_1785035974019_bc13fy"
   },
   {
     "id": "a_1789278666390_ejls4e",
@@ -4095,40 +3649,6 @@
     ],
     "createdAt": "2026-09-13T05:51:06.390Z",
     "studentId": "s_1783145087770_b6wsph"
-  },
-  {
-    "id": "a_1789281230146_owfh1t",
-    "noteId": "note_1789281182603_hp0h3f",
-    "subject": "미적분Ⅰ",
-    "noteName": "이지수_올림포스 유형편_01.함수의 극한",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-13T08:31:50.411Z",
-        "missed": false,
-        "planned": "2026-09-13",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-15T17:19:09.414Z",
-        "missed": false,
-        "planned": "2026-09-15",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-20T09:54:26.596Z",
-        "missed": false,
-        "planned": "2026-09-20",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-13T06:33:50.146Z",
-    "studentId": "s_1783476674835_bt1qix"
   },
   {
     "id": "a_1789282219809_yhgv09",
@@ -4275,74 +3795,6 @@
     "studentId": "s_1777547047005_uo92w5"
   },
   {
-    "id": "a_1789561070712_qexp35",
-    "noteId": "note_1789561056983_cese4d",
-    "subject": "공통수학2",
-    "noteName": "이지우_수학의 왕도_평면좌표",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-16T14:10:02.587Z",
-        "missed": false,
-        "planned": "2026-09-16",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-18T09:41:07.447Z",
-        "missed": false,
-        "planned": "2026-09-18",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-23T11:19:19.470Z",
-        "missed": false,
-        "planned": "2026-09-23",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-16T12:17:50.712Z",
-    "studentId": "s_1783735663261_629qgf"
-  },
-  {
-    "id": "a_1789561120738_ojnj2y",
-    "noteId": "note_1789561111332_lcpmzg",
-    "subject": "공통수학2",
-    "noteName": "이지우_수학의 왕도_직선의 방정식",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-16T14:10:03.317Z",
-        "missed": false,
-        "planned": "2026-09-16",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-18T09:41:08.539Z",
-        "missed": false,
-        "planned": "2026-09-18",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-23T11:19:20.017Z",
-        "missed": false,
-        "planned": "2026-09-23",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-16T12:18:40.738Z",
-    "studentId": "s_1783735663261_629qgf"
-  },
-  {
     "id": "a_1789599604791_m6u5yk",
     "noteId": "note_1789599567817_l07qra",
     "subject": "미적분Ⅰ",
@@ -4375,200 +3827,6 @@
     ],
     "createdAt": "2026-09-16T23:00:04.791Z",
     "studentId": "s_1778404886523_0ag055"
-  },
-  {
-    "id": "a_1789791704456_fcoga1",
-    "noteId": "note_1789791689716_lrk3gr",
-    "subject": "공통수학2",
-    "noteName": "남옥빈_자이스토리 내신기출_~C.120",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-19T08:00:41.763Z",
-        "missed": false,
-        "planned": "2026-09-19",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-21T12:21:47.747Z",
-        "missed": false,
-        "planned": "2026-09-21",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-26T07:12:45.404Z",
-        "missed": false,
-        "planned": "2026-09-26",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-10-11T01:51:08.866Z",
-        "missed": false,
-        "planned": "2026-10-10",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-19T04:21:44.456Z",
-    "studentId": "s_1784950950171_2ycwdo"
-  },
-  {
-    "id": "a_1789792612063_g7h7h4",
-    "noteId": "note_1789792605141_7aqswo",
-    "subject": "공통수학2",
-    "noteName": "남옥빈_개념루트_도형의 이동(~351번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-19T08:00:42.413Z",
-        "missed": false,
-        "planned": "2026-09-19",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-21T12:21:49.274Z",
-        "missed": false,
-        "planned": "2026-09-21",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-26T07:12:46.120Z",
-        "missed": false,
-        "planned": "2026-09-26",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-10-11T01:51:09.600Z",
-        "missed": false,
-        "planned": "2026-10-10",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-19T04:36:52.063Z",
-    "studentId": "s_1784950950171_2ycwdo"
-  },
-  {
-    "id": "a_1789871325868_bp1zku",
-    "noteId": "note_1789871307210_7lgmh7",
-    "subject": "공통수학2",
-    "noteName": "박하윤_개념+유형 개념편_ ~집합 138쪽",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-20T09:54:29.946Z",
-        "missed": false,
-        "planned": "2026-09-20",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-22T15:30:41.243Z",
-        "missed": false,
-        "planned": "2026-09-22",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-28T08:49:09.027Z",
-        "missed": false,
-        "planned": "2026-09-27",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-20T02:28:45.868Z",
-    "studentId": "s_1783741551628_vw0d5m"
-  },
-  {
-    "id": "a_1789879421607_zq6abf",
-    "noteId": "note_1789879412327_vfzeof",
-    "subject": "공통수학2",
-    "noteName": "송시욱_개념루트_원의 방정식(186~201번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-20T09:54:31.512Z",
-        "missed": false,
-        "planned": "2026-09-20",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-22T15:30:43.115Z",
-        "missed": false,
-        "planned": "2026-09-22",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-28T08:49:10.166Z",
-        "missed": false,
-        "planned": "2026-09-27",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-10-11T01:51:13.416Z",
-        "missed": false,
-        "planned": "2026-10-11",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-20T04:43:41.607Z",
-    "studentId": "s_1783741639936_epkpt5"
-  },
-  {
-    "id": "a_1789885047234_3ozwgm",
-    "noteId": "note_1789885028587_w2xsc9",
-    "subject": "미적분Ⅰ",
-    "noteName": "국보민_개념루트_미분계수와 도함수(211~264번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-20T09:54:32.254Z",
-        "missed": false,
-        "planned": "2026-09-20",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-22T15:30:43.733Z",
-        "missed": false,
-        "planned": "2026-09-22",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-28T08:49:10.959Z",
-        "missed": false,
-        "planned": "2026-09-27",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-20T06:17:27.234Z",
-    "studentId": "s_1780833414231_dup17p"
   },
   {
     "id": "a_1789993041699_6i6m9b",
@@ -4673,74 +3931,6 @@
     "studentId": "s_1790074374851_96xx1y"
   },
   {
-    "id": "a_1790482622859_03a0qn",
-    "noteId": "note_1790482608871_9ngr85",
-    "subject": "공통수학2",
-    "noteName": "조한결_개념루트_직선의 방정식(~ 175번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-27T04:17:43.023Z",
-        "missed": false,
-        "planned": "2026-09-27",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-29T09:58:03.508Z",
-        "missed": false,
-        "planned": "2026-09-29",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-10-04T16:27:42.591Z",
-        "missed": false,
-        "planned": "2026-10-04",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-27T04:17:02.859Z",
-    "studentId": "s_1785035974019_bc13fy"
-  },
-  {
-    "id": "a_1790483755560_h6jdsn",
-    "noteId": "note_1790483743985_s5c56z",
-    "subject": "공통수학2",
-    "noteName": "조한결_자이스토리_A.평면좌표(~ A.64)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-27T04:36:10.559Z",
-        "missed": false,
-        "planned": "2026-09-27",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-29T09:58:05.016Z",
-        "missed": false,
-        "planned": "2026-09-29",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-10-04T16:27:43.194Z",
-        "missed": false,
-        "planned": "2026-10-04",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-27T04:35:55.560Z",
-    "studentId": "s_1785035974019_bc13fy"
-  },
-  {
     "id": "a_1790683854211_lox852",
     "noteId": "note_1790683845077_snfbcg",
     "subject": "공통수학2",
@@ -4809,40 +3999,6 @@
     "studentId": "s_1790074374851_96xx1y"
   },
   {
-    "id": "a_1790999390063_a6cx46",
-    "noteId": "note_1790999376204_r43sug",
-    "subject": "공통수학2",
-    "noteName": "남옥빈_자이스토리 내신기출_도형의 이동(~D101)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-10-03T04:22:35.726Z",
-        "missed": false,
-        "planned": "2026-10-03",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-10-05T10:14:11.593Z",
-        "missed": false,
-        "planned": "2026-10-05",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-10-11T01:51:10.383Z",
-        "missed": false,
-        "planned": "2026-10-10",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-10-03T03:49:50.063Z",
-    "studentId": "s_1784950950171_2ycwdo"
-  },
-  {
     "id": "a_1791264485752_q905r1",
     "noteId": "note_1791264475465_0b9g5i",
     "subject": "공통수학2",
@@ -4867,32 +4023,6 @@
     ],
     "createdAt": "2026-10-06T05:28:05.752Z",
     "studentId": "s_1790074374851_96xx1y"
-  },
-  {
-    "id": "a_1791373729776_r88ydw",
-    "noteId": "note_1791373715532_ksh76z",
-    "subject": "공통수학2",
-    "noteName": "남옥빈_자이스토리 내신기출_E.집합의 뜻과 표현",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-10-08T05:34:38.443Z",
-        "missed": false,
-        "planned": "2026-10-07",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-10-10T00:10:46.464Z",
-        "missed": false,
-        "planned": "2026-10-09",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-10-07T11:48:49.776Z",
-    "studentId": "s_1784950950171_2ycwdo"
   },
   {
     "id": "task_1792069433219_7ldsa3",
@@ -4970,17 +4100,6 @@
     "studentId": "s_1779948611035_qbdt5h",
     "assignedAt": "2026-10-18T07:43:00.323Z",
     "templateId": "tpl_mv9jvcebah40"
-  },
-  {
-    "id": "task_1792576262326_ubtbbg",
-    "type": "task",
-    "title": "이차부등식까지 풀어오기",
-    "repeat": null,
-    "batchId": "t_mvhxmg8m",
-    "dueDate": "2026-10-23",
-    "studentId": "s_1780309359751_gjl2s0",
-    "assignedAt": "2026-10-21T09:51:02.325Z",
-    "fromLesson": "lesson_1792576262326_ex2lzs"
   },
   {
     "id": "a_1792678158548_2s96sk",

@@ -5192,5 +5192,39 @@
       }
     ],
     "createdAt": "2026-12-03T18:00:23.480Z"
+  },
+  {
+    "id": "a_1796321147135_kh673j",
+    "noteId": "note_1796321142356_t0h1m5",
+    "noteName": "문대승_12월 5일 오답",
+    "studentId": "s_1780190418387_a11waf",
+    "subject": "미적분Ⅰ",
+    "schedule": [
+      {
+        "stage": 1,
+        "planned": "2026-12-04",
+        "actualDone": false,
+        "doneAt": null
+      },
+      {
+        "stage": 2,
+        "planned": "2026-12-06",
+        "actualDone": false,
+        "doneAt": null
+      },
+      {
+        "stage": 3,
+        "planned": "2026-12-11",
+        "actualDone": false,
+        "doneAt": null
+      },
+      {
+        "stage": 4,
+        "planned": "2026-12-25",
+        "actualDone": false,
+        "doneAt": null
+      }
+    ],
+    "createdAt": "2026-12-03T18:05:47.135Z"
   }
 ]

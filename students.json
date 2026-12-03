@@ -551,20 +551,20 @@
     ],
     "pageCode": "t644dsvutyb8",
     "parentPhone": "010-2057-3822",
+    "classHistory": [
+      {
+        "to": null,
+        "from": "",
+        "classId": "cls_1780311125071_i1638e"
+      }
+    ],
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-8284-3822",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true,
-    "classHistory": [
-      {
-        "classId": "cls_1780311125071_i1638e",
-        "from": "",
-        "to": null
-      }
-    ]
+    "showCompletionRate": true
   },
   {
     "id": "s_1780633652940_9hqjzx",

@@ -5490,9 +5490,11 @@
       },
       {
         "stage": 4,
-        "doneAt": null,
+        "doneAt": "2026-12-03T07:04:58.754Z",
         "planned": "2026-12-02",
-        "actualDone": false
+        "actualDone": true,
+        "missed": false,
+        "missedAt": null
       }
     ],
     "createdAt": "2026-11-11T13:54:52.029Z",
@@ -5920,9 +5922,11 @@
       },
       {
         "stage": 3,
-        "doneAt": null,
+        "doneAt": "2026-12-03T07:04:59.650Z",
         "planned": "2026-12-02",
-        "actualDone": false
+        "actualDone": true,
+        "missed": false,
+        "missedAt": null
       }
     ],
     "createdAt": "2026-11-25T11:27:03.480Z",
@@ -5983,11 +5987,11 @@
   {
     "id": "task_1796212033132_dgicl1",
     "type": "task",
-    "studentId": "s_1795685308557_y6l5pv",
     "title": "프린트 오답 하기",
-    "dueDate": "2026-12-03",
-    "assignedAt": "2026-12-02T11:47:13.132Z",
+    "repeat": null,
     "batchId": "t_mx629my4",
-    "repeat": null
+    "dueDate": "2026-12-03",
+    "studentId": "s_1795685308557_y6l5pv",
+    "assignedAt": "2026-12-02T11:47:13.132Z"
   }
 ]

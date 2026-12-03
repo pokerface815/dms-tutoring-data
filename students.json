@@ -516,7 +516,8 @@
     "grade": "기타",
     "school": "창평고",
     "classes": [
-      "cls_1780355764530_wxb5as"
+      "cls_1780355764530_wxb5as",
+      "cls_1780310019938_5xpe6o"
     ],
     "pageCode": "3neea68kw4pt",
     "parentPhone": "010-9327-7661",
@@ -525,6 +526,11 @@
         "to": null,
         "from": "",
         "classId": "cls_1780355764530_wxb5as"
+      },
+      {
+        "classId": "cls_1780310019938_5xpe6o",
+        "from": "2026-12-04",
+        "to": null
       }
     ],
     "notifyParent": true,

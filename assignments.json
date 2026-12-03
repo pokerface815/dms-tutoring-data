@@ -5114,5 +5114,15 @@
     "dueDate": "2026-12-03",
     "studentId": "s_1795685308557_y6l5pv",
     "assignedAt": "2026-12-02T11:47:13.132Z"
+  },
+  {
+    "id": "task_1796315558809_pc51ip",
+    "type": "task",
+    "studentId": "s_1780190418387_a11waf",
+    "title": "테스트",
+    "dueDate": "2026-12-04",
+    "assignedAt": "2026-12-03T16:32:38.809Z",
+    "batchId": "t_mx7rwjvd",
+    "repeat": null
   }
 ]

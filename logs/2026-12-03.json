@@ -1,0 +1,64 @@
+[
+  {
+    "run_at": "2026-12-03T16:00:48.308674+09:00",
+    "dry_run": false,
+    "test_mode": false,
+    "summary": {
+      "sent": 5,
+      "failed": 0,
+      "total": 5
+    },
+    "entries": [
+      {
+        "student_id": "s_1777538277049_9le2r7",
+        "student_name": "송유림",
+        "category": "overdue",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-4837",
+        "text_length": 30,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1790074374851_96xx1y",
+        "student_name": "장하늘",
+        "category": "today",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-6785",
+        "text_length": 38,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1790074374851_96xx1y",
+        "student_name": "장하늘",
+        "category": "overdue",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-6785",
+        "text_length": 39,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1795685308557_y6l5pv",
+        "student_name": "이채윤",
+        "category": "task",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-6303",
+        "text_length": 23,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1795685308557_y6l5pv",
+        "student_name": "이채윤",
+        "category": "task",
+        "recipient_type": "parent",
+        "to_number_masked": "010-****-6303",
+        "text_length": 57,
+        "dry_run": false,
+        "result": "sent"
+      }
+    ]
+  }
+]

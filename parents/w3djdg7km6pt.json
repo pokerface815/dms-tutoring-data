@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T17:27:29.544Z",
+  "generatedAt": "2026-12-03T14:27:05.094Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -8,6 +8,31 @@
     "grade": "중2"
   },
   "months": [
+    {
+      "ym": "2026-12",
+      "label": "2026년 12월",
+      "lessons": [
+        {
+          "date": "2026-12-02",
+          "weekday": "수",
+          "className": "",
+          "content": "",
+          "task": "",
+          "taskDue": "",
+          "myNote": "",
+          "extraAssignments": [
+            {
+              "title": "프린트 오답 하기",
+              "dueDate": "2026-12-03",
+              "isConfirmed": true
+            }
+          ],
+          "hasLesson": false
+        }
+      ],
+      "completionRate": null,
+      "noteStages": null
+    },
     {
       "ym": "2026-11",
       "label": "2026년 11월",

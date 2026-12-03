@@ -1176,16 +1176,5 @@
     "updatedAt": "2026-10-21T09:51:02.325Z",
     "taskBatchId": "t_mvhxmg8m",
     "studentNotes": []
-  },
-  {
-    "id": "lesson_1796322252875_n87hhd",
-    "classId": "cls_1780310019938_5xpe6o",
-    "date": "2026-12-04",
-    "content": "미적분1 정적분의 활용",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mx7vw11n",
-    "createdAt": "2026-12-03T18:24:12.875Z",
-    "updatedAt": "2026-12-03T18:24:12.875Z"
   }
 ]

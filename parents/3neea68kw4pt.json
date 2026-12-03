@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T17:20:37.683Z",
+  "generatedAt": "2026-12-03T18:30:08.884Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -12,6 +12,18 @@
       "ym": "2026-12",
       "label": "2026년 12월",
       "lessons": [
+        {
+          "date": "2026-12-04",
+          "weekday": "금",
+          "className": "토,일 2시",
+          "content": "미적분1 정적분의 활용 (~ 230쪽)",
+          "task": "연습문제 풀이",
+          "taskDue": "2026-12-05",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        },
         {
           "date": "2026-12-03",
           "weekday": "목",
@@ -304,6 +316,48 @@
       "endDate": "2026-08-05",
       "createdAt": "2026-07-07T09:05:29.025Z",
       "updatedAt": "2026-07-07T09:38:04.506Z"
+    },
+    {
+      "id": "ae_1786459949232_vpvqe",
+      "date": "2026-08-15",
+      "type": "closed",
+      "title": "고등 수업 휴업",
+      "images": [],
+      "target": {
+        "kind": "class",
+        "classIds": [
+          "cls_1780310019938_5xpe6o",
+          "cls_1780310061018_vay6zf",
+          "cls_1780310095581_j36rd5",
+          "cls_1783735589810_tlwac7",
+          "cls_1783741486590_iyer5b"
+        ]
+      },
+      "content": "",
+      "endDate": "2026-08-16",
+      "createdAt": "2026-08-11T14:52:29.232Z",
+      "updatedAt": "2026-08-11T14:52:29.232Z"
+    },
+    {
+      "id": "ae_1786459975890_rm505",
+      "date": "2026-08-17",
+      "type": "event",
+      "title": "16일 수업 보충",
+      "images": [],
+      "target": {
+        "kind": "class",
+        "classIds": [
+          "cls_1780310019938_5xpe6o",
+          "cls_1780310061018_vay6zf",
+          "cls_1780310095581_j36rd5",
+          "cls_1783735589810_tlwac7",
+          "cls_1783741486590_iyer5b"
+        ]
+      },
+      "content": "",
+      "endDate": "",
+      "createdAt": "2026-08-11T14:52:55.890Z",
+      "updatedAt": "2026-08-11T14:52:55.890Z"
     }
   ]
 }

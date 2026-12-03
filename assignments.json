@@ -5196,5 +5196,60 @@
       }
     ],
     "createdAt": "2026-12-03T18:06:06.017Z"
+  },
+  {
+    "id": "task_1796322252875_xvdc7t",
+    "type": "task",
+    "studentId": "s_1778908285779_1cmzde",
+    "title": "연습문제 풀이",
+    "dueDate": "2026-12-05",
+    "assignedAt": "2026-12-03T18:24:12.875Z",
+    "batchId": "t_mx7vw11n",
+    "repeat": null,
+    "fromLesson": "lesson_1796322252875_n87hhd"
+  },
+  {
+    "id": "task_1796322252875_5tvsio",
+    "type": "task",
+    "studentId": "s_1780190418387_a11waf",
+    "title": "연습문제 풀이",
+    "dueDate": "2026-12-05",
+    "assignedAt": "2026-12-03T18:24:12.875Z",
+    "batchId": "t_mx7vw11n",
+    "repeat": null,
+    "fromLesson": "lesson_1796322252875_n87hhd"
+  },
+  {
+    "id": "task_1796322252875_f4csq5",
+    "type": "task",
+    "studentId": "s_1783145087770_b6wsph",
+    "title": "연습문제 풀이",
+    "dueDate": "2026-12-05",
+    "assignedAt": "2026-12-03T18:24:12.875Z",
+    "batchId": "t_mx7vw11n",
+    "repeat": null,
+    "fromLesson": "lesson_1796322252875_n87hhd"
+  },
+  {
+    "id": "task_1796322252875_dbi9hs",
+    "type": "task",
+    "studentId": "s_1783505825104_ci241f",
+    "title": "연습문제 풀이",
+    "dueDate": "2026-12-05",
+    "assignedAt": "2026-12-03T18:24:12.875Z",
+    "batchId": "t_mx7vw11n",
+    "repeat": null,
+    "fromLesson": "lesson_1796322252875_n87hhd"
+  },
+  {
+    "id": "task_1796322252875_kenln4",
+    "type": "task",
+    "studentId": "s_1784437736068_jgkmca",
+    "title": "연습문제 풀이",
+    "dueDate": "2026-12-05",
+    "assignedAt": "2026-12-03T18:24:12.875Z",
+    "batchId": "t_mx7vw11n",
+    "repeat": null,
+    "fromLesson": "lesson_1796322252875_n87hhd"
   }
 ]

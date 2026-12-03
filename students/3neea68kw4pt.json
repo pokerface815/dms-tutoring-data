@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-30T07:44:54.527Z",
+  "generatedAt": "2026-12-03T17:20:34.705Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -439,6 +439,42 @@
       "startedAt": 1788461635923,
       "reflection": "",
       "sharedWithParent": false
+    },
+    {
+      "id": "effort_mx7kw8k4btx",
+      "method": "문제 풀이",
+      "content": "문풀",
+      "endedAt": 1796303786836,
+      "seconds": 3010,
+      "subject": "미적분1",
+      "createdAt": "2026-12-03T13:16:26.836Z",
+      "startedAt": 1796300761580,
+      "reflection": "",
+      "sharedWithParent": false
+    },
+    {
+      "id": "effort_mx7n2fhs2jk",
+      "method": "문제 풀이",
+      "content": "작업",
+      "endedAt": 1796307434992,
+      "seconds": 3634,
+      "subject": "기하",
+      "createdAt": "2026-12-03T14:17:14.992Z",
+      "startedAt": 1796303788633,
+      "reflection": "",
+      "sharedWithParent": false
+    },
+    {
+      "id": "effort_mx7o0rbjfs1",
+      "method": "문제 풀이",
+      "content": "개념",
+      "endedAt": 1796309036623,
+      "seconds": 1580,
+      "subject": "미적분2",
+      "createdAt": "2026-12-03T14:43:56.623Z",
+      "startedAt": 1796307436070,
+      "reflection": "",
+      "sharedWithParent": false
     }
   ],
   "syncedEffortDeletedIds": [
@@ -805,6 +841,10 @@
     "task_1780626028556_p0iasm__20260607": {
       "confirmed": true,
       "confirmedAt": "2026-06-05T02:45:27.825Z"
+    },
+    "task_1796315558809_pc51ip__1": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-03T17:20:28.755Z"
     }
   },
   "tasks": [
@@ -847,6 +887,14 @@
       "dueDate": "2026-11-09",
       "isRepeat": false,
       "assignedAt": "2026-11-08T12:04:55.541Z"
+    },
+    {
+      "assignmentId": "task_1796315558809_pc51ip",
+      "round": 1,
+      "title": "테스트",
+      "dueDate": "2026-12-03",
+      "isRepeat": false,
+      "assignedAt": "2026-12-03T16:32:38.809Z"
     }
   ],
   "pendingSchedule": [],
@@ -880,6 +928,12 @@
       "title": "테스트",
       "assignedAt": "2026-11-08T12:04:55.541Z",
       "dueDate": "2026-11-09"
+    },
+    {
+      "assignmentId": "task_1796315558809_pc51ip",
+      "title": "테스트",
+      "assignedAt": "2026-12-03T16:32:38.809Z",
+      "dueDate": "2026-12-03"
     }
   ],
   "myGrades": [

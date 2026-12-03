@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-14T13:58:11.585Z",
+  "generatedAt": "2026-12-03T17:20:37.683Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -8,6 +8,35 @@
     "grade": "기타"
   },
   "months": [
+    {
+      "ym": "2026-12",
+      "label": "2026년 12월",
+      "lessons": [
+        {
+          "date": "2026-12-03",
+          "weekday": "목",
+          "className": "",
+          "content": "",
+          "task": "",
+          "taskDue": "",
+          "myNote": "",
+          "extraAssignments": [
+            {
+              "title": "테스트",
+              "dueDate": "2026-12-03",
+              "isConfirmed": true
+            }
+          ],
+          "hasLesson": false
+        }
+      ],
+      "completionRate": {
+        "done": 1,
+        "total": 1,
+        "percent": 100
+      },
+      "noteStages": null
+    },
     {
       "ym": "2026-11",
       "label": "2026년 11월",
@@ -219,15 +248,47 @@
   ],
   "effortLogs": {
     "enabled": true,
-    "uploadedAt": "2026-11-04T03:18:41.916Z",
+    "uploadedAt": "2026-12-03T14:43:56.627Z",
     "summary": {
       "todaySec": 0,
-      "weekSec": 0,
-      "monthSec": 0,
-      "streak": 0,
-      "bySubjectMonth": {}
+      "weekSec": 8224,
+      "monthSec": 8224,
+      "streak": 1,
+      "bySubjectMonth": {
+        "미적분1": 3010,
+        "기하": 3634,
+        "미적분2": 1580
+      }
     },
-    "logs": []
+    "logs": [
+      {
+        "id": "effort_mx7o0rbjfs1",
+        "startedAt": 1796307436070,
+        "seconds": 1580,
+        "subject": "미적분2",
+        "method": "문제 풀이",
+        "content": "개념",
+        "reflection": ""
+      },
+      {
+        "id": "effort_mx7n2fhs2jk",
+        "startedAt": 1796303788633,
+        "seconds": 3634,
+        "subject": "기하",
+        "method": "문제 풀이",
+        "content": "작업",
+        "reflection": ""
+      },
+      {
+        "id": "effort_mx7kw8k4btx",
+        "startedAt": 1796300761580,
+        "seconds": 3010,
+        "subject": "미적분1",
+        "method": "문제 풀이",
+        "content": "문풀",
+        "reflection": ""
+      }
+    ]
   },
   "academyEvents": [
     {

@@ -5251,5 +5251,15 @@
     "studentId": "s_1784437736068_jgkmca",
     "assignedAt": "2026-12-03T18:25:32.103Z",
     "fromLesson": "lesson_1796322332103_4bjbxd"
+  },
+  {
+    "id": "task_1796383399175_9x4spt",
+    "type": "task",
+    "studentId": "s_1795685308557_y6l5pv",
+    "title": "화정중 기출 풀기",
+    "dueDate": "2026-12-06",
+    "assignedAt": "2026-12-04T11:23:19.175Z",
+    "batchId": "t_mx8waltz",
+    "repeat": null
   }
 ]

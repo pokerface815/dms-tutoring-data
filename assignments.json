@@ -5086,10 +5086,10 @@
       {
         "stage": 3,
         "doneAt": "2026-12-03T15:16:19.941Z",
-        "planned": "2026-12-03",
-        "actualDone": true,
         "missed": false,
-        "missedAt": null
+        "planned": "2026-12-03",
+        "missedAt": null,
+        "actualDone": true
       }
     ],
     "createdAt": "2026-11-26T11:09:28.243Z",
@@ -5118,138 +5118,138 @@
   {
     "id": "task_1796315558809_pc51ip",
     "type": "task",
-    "studentId": "s_1780190418387_a11waf",
     "title": "테스트",
-    "dueDate": "2026-12-03",
-    "assignedAt": "2026-12-03T16:32:38.809Z",
+    "repeat": null,
     "batchId": "t_mx7rwjvd",
-    "repeat": null
+    "dueDate": "2026-12-03",
+    "studentId": "s_1780190418387_a11waf",
+    "assignedAt": "2026-12-03T16:32:38.809Z"
   },
   {
     "id": "a_1796321147135_kh673j",
     "noteId": "note_1796321142356_t0h1m5",
-    "noteName": "문대승_12월 5일 오답",
-    "studentId": "s_1780190418387_a11waf",
     "subject": "미적분Ⅰ",
+    "noteName": "문대승_12월 5일 오답",
     "schedule": [
       {
         "stage": 1,
-        "planned": "2026-12-04",
-        "actualDone": true,
         "doneAt": "2026-12-03T18:20:31.742Z",
         "missed": false,
-        "missedAt": null
+        "planned": "2026-12-04",
+        "missedAt": null,
+        "actualDone": true
       },
       {
         "stage": 2,
+        "doneAt": null,
         "planned": "2026-12-06",
-        "actualDone": false,
-        "doneAt": null
+        "actualDone": false
       },
       {
         "stage": 3,
+        "doneAt": null,
         "planned": "2026-12-11",
-        "actualDone": false,
-        "doneAt": null
+        "actualDone": false
       },
       {
         "stage": 4,
+        "doneAt": null,
         "planned": "2026-12-25",
-        "actualDone": false,
-        "doneAt": null
+        "actualDone": false
       }
     ],
-    "createdAt": "2026-12-03T18:05:47.135Z"
+    "createdAt": "2026-12-03T18:05:47.135Z",
+    "studentId": "s_1780190418387_a11waf"
   },
   {
     "id": "a_1796321166017_fge2ze",
     "noteId": "note_1796321162342_tdpl81",
-    "noteName": "문대승_12월 3일 오답",
-    "studentId": "s_1780190418387_a11waf",
     "subject": "미적분Ⅰ",
+    "noteName": "문대승_12월 3일 오답",
     "schedule": [
       {
         "stage": 1,
-        "planned": "2026-12-04",
-        "actualDone": true,
         "doneAt": "2026-12-03T18:20:32.506Z",
         "missed": false,
-        "missedAt": null
+        "planned": "2026-12-04",
+        "missedAt": null,
+        "actualDone": true
       },
       {
         "stage": 2,
+        "doneAt": null,
         "planned": "2026-12-06",
-        "actualDone": false,
-        "doneAt": null
+        "actualDone": false
       },
       {
         "stage": 3,
+        "doneAt": null,
         "planned": "2026-12-11",
-        "actualDone": false,
-        "doneAt": null
+        "actualDone": false
       },
       {
         "stage": 4,
+        "doneAt": null,
         "planned": "2026-12-25",
-        "actualDone": false,
-        "doneAt": null
+        "actualDone": false
       }
     ],
-    "createdAt": "2026-12-03T18:06:06.017Z"
+    "createdAt": "2026-12-03T18:06:06.017Z",
+    "studentId": "s_1780190418387_a11waf"
   },
   {
     "id": "task_1796322332103_f6uept",
     "type": "task",
-    "studentId": "s_1778908285779_1cmzde",
     "title": "연습문제 풀이",
-    "dueDate": "2026-12-05",
-    "assignedAt": "2026-12-03T18:25:32.103Z",
-    "batchId": "t_mx7vxq6f",
     "repeat": null,
+    "batchId": "t_mx7vxq6f",
+    "dueDate": "2026-12-05",
+    "studentId": "s_1778908285779_1cmzde",
+    "assignedAt": "2026-12-03T18:25:32.103Z",
     "fromLesson": "lesson_1796322332103_4bjbxd"
   },
   {
     "id": "task_1796322332103_7lwaa3",
     "type": "task",
-    "studentId": "s_1780190418387_a11waf",
     "title": "연습문제 풀이",
-    "dueDate": "2026-12-05",
-    "assignedAt": "2026-12-03T18:25:32.103Z",
-    "batchId": "t_mx7vxq6f",
     "repeat": null,
+    "batchId": "t_mx7vxq6f",
+    "dueDate": "2026-12-05",
+    "studentId": "s_1780190418387_a11waf",
+    "assignedAt": "2026-12-03T18:25:32.103Z",
     "fromLesson": "lesson_1796322332103_4bjbxd"
   },
   {
     "id": "task_1796322332103_nhco46",
     "type": "task",
-    "studentId": "s_1783145087770_b6wsph",
     "title": "연습문제 풀이",
-    "dueDate": "2026-12-05",
-    "assignedAt": "2026-12-03T18:25:32.103Z",
-    "batchId": "t_mx7vxq6f",
     "repeat": null,
+    "batchId": "t_mx7vxq6f",
+    "dueDate": "2026-12-05",
+    "studentId": "s_1783145087770_b6wsph",
+    "assignedAt": "2026-12-03T18:25:32.103Z",
     "fromLesson": "lesson_1796322332103_4bjbxd"
   },
   {
     "id": "task_1796322332103_5lw2sz",
     "type": "task",
-    "studentId": "s_1783505825104_ci241f",
     "title": "연습문제 풀이",
-    "dueDate": "2026-12-05",
-    "assignedAt": "2026-12-03T18:25:32.103Z",
-    "batchId": "t_mx7vxq6f",
     "repeat": null,
+    "batchId": "t_mx7vxq6f",
+    "dueDate": "2026-12-05",
+    "studentId": "s_1783505825104_ci241f",
+    "assignedAt": "2026-12-03T18:25:32.103Z",
     "fromLesson": "lesson_1796322332103_4bjbxd"
   },
   {
     "id": "task_1796322332103_ul1z5h",
     "type": "task",
-    "studentId": "s_1784437736068_jgkmca",
     "title": "연습문제 풀이",
-    "dueDate": "2026-12-05",
-    "assignedAt": "2026-12-03T18:25:32.103Z",
-    "batchId": "t_mx7vxq6f",
     "repeat": null,
+    "batchId": "t_mx7vxq6f",
+    "dueDate": "2026-12-05",
+    "studentId": "s_1784437736068_jgkmca",
+    "assignedAt": "2026-12-03T18:25:32.103Z",
     "fromLesson": "lesson_1796322332103_4bjbxd"
   }
 ]

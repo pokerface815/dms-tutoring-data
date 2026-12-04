@@ -528,9 +528,9 @@
         "classId": "cls_1780355764530_wxb5as"
       },
       {
-        "classId": "cls_1780310019938_5xpe6o",
+        "to": null,
         "from": "2026-12-04",
-        "to": null
+        "classId": "cls_1780310019938_5xpe6o"
       }
     ],
     "notifyParent": true,

@@ -19,7 +19,9 @@
     "order": 6,
     "createdAt": "2026-06-01T10:22:50.989Z",
     "lessonSlot": 5,
-    "showInParent": true
+    "showInParent": true,
+    "archived": true,
+    "endedAt": 1796569440786
   },
   {
     "id": "cls_1780310019938_5xpe6o",

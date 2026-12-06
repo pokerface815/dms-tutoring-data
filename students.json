@@ -842,10 +842,18 @@
     "name": "이채윤",
     "grade": "중2",
     "school": "문화중",
-    "classes": [],
+    "classes": [
+      "cls_1796569386701_jegg7i"
+    ],
     "pageCode": "w3djdg7km6pt",
     "parentPhone": "010-9220-6303",
-    "classHistory": [],
+    "classHistory": [
+      {
+        "classId": "cls_1796569386701_jegg7i",
+        "from": "2026-12-07",
+        "to": null
+      }
+    ],
     "notifyParent": true,
     "showMakeNote": true,
     "studentPhone": "010-5211-6303",

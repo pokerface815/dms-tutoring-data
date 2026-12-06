@@ -174,7 +174,8 @@
     "name": "월,수,금_5시 중3",
     "order": 21,
     "createdAt": "2026-12-06T05:26:40.258Z",
-    "showInParent": true
+    "showInParent": true,
+    "slot": 0
   },
   {
     "id": "cls_1796569327103_swibug",
@@ -182,6 +183,16 @@
     "memo": "",
     "showInParent": true,
     "order": 22,
-    "createdAt": "2026-12-06T15:02:07.103Z"
+    "createdAt": "2026-12-06T15:02:07.103Z",
+    "slot": 6
+  },
+  {
+    "id": "cls_1796569386701_jegg7i",
+    "name": "이채윤 개별",
+    "memo": "",
+    "showInParent": true,
+    "order": 23,
+    "createdAt": "2026-12-06T15:03:06.701Z",
+    "slot": 9
   }
 ]

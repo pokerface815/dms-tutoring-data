@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T14:03:07.094Z",
+  "generatedAt": "2026-12-06T12:47:37.069Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -8,6 +8,19 @@
     "grade": "고2"
   },
   "months": [
+    {
+      "ym": "2026-12",
+      "label": "2026년 12월",
+      "lessons": [],
+      "completionRate": null,
+      "noteStages": {
+        "4": {
+          "done": 1,
+          "total": 1,
+          "percent": 100
+        }
+      }
+    },
     {
       "ym": "2026-11",
       "label": "2026년 11월",

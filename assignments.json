@@ -5261,5 +5261,27 @@
     "assignedAt": "2026-12-04T11:23:19.175Z",
     "batchId": "t_mx8waltz",
     "repeat": null
+  },
+  {
+    "id": "task_1796534829237_y95c72",
+    "type": "task",
+    "studentId": "s_1780314459772_frngyj",
+    "title": "진도부분까지 풀어오기",
+    "dueDate": "2026-12-07",
+    "assignedAt": "2026-12-06T05:27:09.237Z",
+    "batchId": "t_mxbega0l",
+    "repeat": null,
+    "fromLesson": "lesson_1796534829237_tw4x8h"
+  },
+  {
+    "id": "task_1796534829237_y91t21",
+    "type": "task",
+    "studentId": "s_1780633652940_9hqjzx",
+    "title": "진도부분까지 풀어오기",
+    "dueDate": "2026-12-07",
+    "assignedAt": "2026-12-06T05:27:09.237Z",
+    "batchId": "t_mxbega0l",
+    "repeat": null,
+    "fromLesson": "lesson_1796534829237_tw4x8h"
   }
 ]

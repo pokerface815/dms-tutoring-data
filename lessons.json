@@ -1187,5 +1187,16 @@
     "updatedAt": "2026-12-03T18:25:32.103Z",
     "taskBatchId": "t_mx7vxq6f",
     "studentNotes": []
+  },
+  {
+    "id": "lesson_1796534829237_tw4x8h",
+    "classId": "cls_1796534800258_7k5t3h",
+    "date": "2026-12-06",
+    "content": "복소수의 개념 및 사칙연산",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": "t_mxbega0l",
+    "createdAt": "2026-12-06T05:27:09.237Z",
+    "updatedAt": "2026-12-06T05:27:09.237Z"
   }
 ]

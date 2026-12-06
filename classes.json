@@ -175,7 +175,8 @@
     "order": 21,
     "createdAt": "2026-12-06T05:26:40.258Z",
     "showInParent": true,
-    "slot": 0
+    "slot": 0,
+    "lessonSlot": 0
   },
   {
     "id": "cls_1796569327103_swibug",
@@ -184,7 +185,8 @@
     "showInParent": true,
     "order": 22,
     "createdAt": "2026-12-06T15:02:07.103Z",
-    "slot": 6
+    "slot": 6,
+    "lessonSlot": 8
   },
   {
     "id": "cls_1796569386701_jegg7i",
@@ -193,6 +195,7 @@
     "showInParent": true,
     "order": 23,
     "createdAt": "2026-12-06T15:03:06.701Z",
-    "slot": 9
+    "slot": 9,
+    "lessonSlot": 11
   }
 ]

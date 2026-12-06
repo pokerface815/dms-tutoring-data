@@ -849,9 +849,9 @@
     "parentPhone": "010-9220-6303",
     "classHistory": [
       {
-        "classId": "cls_1796569386701_jegg7i",
+        "to": null,
         "from": "2026-12-07",
-        "to": null
+        "classId": "cls_1796569386701_jegg7i"
       }
     ],
     "notifyParent": true,
@@ -880,9 +880,9 @@
     "parentPhone": "010-6309-6848",
     "classHistory": [
       {
-        "classId": "cls_1796569327103_swibug",
+        "to": null,
         "from": "2026-12-07",
-        "to": null
+        "classId": "cls_1796569327103_swibug"
       }
     ],
     "notifyParent": true,

@@ -565,9 +565,9 @@
         "classId": "cls_1780311125071_i1638e"
       },
       {
-        "classId": "cls_1796534800258_7k5t3h",
+        "to": null,
         "from": "2026-12-06",
-        "to": null
+        "classId": "cls_1796534800258_7k5t3h"
       }
     ],
     "notifyParent": false,
@@ -607,9 +607,9 @@
         "classId": "cls_1780910683163_gtovnl"
       },
       {
-        "classId": "cls_1796534800258_7k5t3h",
+        "to": null,
         "from": "2026-12-06",
-        "to": null
+        "classId": "cls_1796534800258_7k5t3h"
       }
     ],
     "notifyParent": false,

@@ -4652,10 +4652,10 @@
       {
         "stage": 4,
         "doneAt": "2026-12-06T07:44:44.578Z",
-        "planned": "2026-12-05",
-        "actualDone": true,
         "missed": false,
-        "missedAt": null
+        "planned": "2026-12-05",
+        "missedAt": null,
+        "actualDone": true
       }
     ],
     "createdAt": "2026-11-14T09:47:01.454Z",
@@ -4694,10 +4694,10 @@
       {
         "stage": 4,
         "doneAt": "2026-12-06T07:44:47.724Z",
-        "planned": "2026-12-05",
-        "actualDone": true,
         "missed": false,
-        "missedAt": null
+        "planned": "2026-12-05",
+        "missedAt": null,
+        "actualDone": true
       }
     ],
     "createdAt": "2026-11-14T13:57:10.382Z",
@@ -4770,10 +4770,10 @@
       {
         "stage": 4,
         "doneAt": "2026-12-06T10:34:38.582Z",
-        "planned": "2026-12-06",
-        "actualDone": true,
         "missed": false,
-        "missedAt": null
+        "planned": "2026-12-06",
+        "missedAt": null,
+        "actualDone": true
       }
     ],
     "createdAt": "2026-11-15T12:08:17.735Z",
@@ -5189,33 +5189,33 @@
   {
     "id": "task_1796383399175_9x4spt",
     "type": "task",
-    "studentId": "s_1795685308557_y6l5pv",
     "title": "화정중 기출 풀기",
-    "dueDate": "2026-12-06",
-    "assignedAt": "2026-12-04T11:23:19.175Z",
+    "repeat": null,
     "batchId": "t_mx8waltz",
-    "repeat": null
+    "dueDate": "2026-12-06",
+    "studentId": "s_1795685308557_y6l5pv",
+    "assignedAt": "2026-12-04T11:23:19.175Z"
   },
   {
     "id": "task_1796534829237_y95c72",
     "type": "task",
-    "studentId": "s_1780314459772_frngyj",
     "title": "진도부분까지 풀어오기",
-    "dueDate": "2026-12-07",
-    "assignedAt": "2026-12-06T05:27:09.237Z",
-    "batchId": "t_mxbega0l",
     "repeat": null,
+    "batchId": "t_mxbega0l",
+    "dueDate": "2026-12-07",
+    "studentId": "s_1780314459772_frngyj",
+    "assignedAt": "2026-12-06T05:27:09.237Z",
     "fromLesson": "lesson_1796534829237_tw4x8h"
   },
   {
     "id": "task_1796534829237_y91t21",
     "type": "task",
-    "studentId": "s_1780633652940_9hqjzx",
     "title": "진도부분까지 풀어오기",
-    "dueDate": "2026-12-07",
-    "assignedAt": "2026-12-06T05:27:09.237Z",
-    "batchId": "t_mxbega0l",
     "repeat": null,
+    "batchId": "t_mxbega0l",
+    "dueDate": "2026-12-07",
+    "studentId": "s_1780633652940_9hqjzx",
+    "assignedAt": "2026-12-06T05:27:09.237Z",
     "fromLesson": "lesson_1796534829237_tw4x8h"
   }
 ]

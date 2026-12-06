@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T14:03:13.703Z",
+  "generatedAt": "2026-12-06T12:47:43.074Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -174,12 +174,33 @@
     "total": 0,
     "done": 0,
     "percent": 0,
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-29"
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-06"
   },
-  "teacherConfirms": {},
-  "tasks": [],
+  "teacherConfirms": {
+    "task_1796322332103_f6uept__1": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-06T10:35:00.753Z"
+    }
+  },
+  "tasks": [
+    {
+      "assignmentId": "task_1796322332103_f6uept",
+      "round": 1,
+      "title": "연습문제 풀이",
+      "dueDate": "2026-12-05",
+      "isRepeat": false,
+      "assignedAt": "2026-12-03T18:25:32.103Z"
+    }
+  ],
   "pendingSchedule": [],
-  "taskDefs": [],
+  "taskDefs": [
+    {
+      "assignmentId": "task_1796322332103_f6uept",
+      "title": "연습문제 풀이",
+      "assignedAt": "2026-12-03T18:25:32.103Z",
+      "dueDate": "2026-12-05"
+    }
+  ],
   "myGrades": []
 }

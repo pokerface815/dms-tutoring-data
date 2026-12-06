@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-03T14:27:02.806Z",
+  "generatedAt": "2026-12-06T13:51:19.610Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -40,10 +40,14 @@
       "confirmedAt": "2026-11-27T17:27:39.025Z"
     },
     "task_1796212033132_dgicl1__1": {
-      "comment": "고생했어요^^",
-      "commentAt": "2026-12-03T14:26:56.779Z",
       "confirmed": true,
-      "confirmedAt": "2026-12-03T14:26:56.780Z"
+      "confirmedAt": "2026-12-03T14:27:03.580Z"
+    },
+    "task_1796383399175_9x4spt__1": {
+      "comment": "3, 5, 19번은 맞았어야 됐는데, 조금 아쉽고만ㅋ\n6번은 보조선을 찾아서 잘 풀었어요~~",
+      "commentAt": "2026-12-06T13:51:13.665Z",
+      "confirmed": true,
+      "confirmedAt": "2026-12-06T13:51:13.665Z"
     }
   },
   "tasks": [
@@ -62,6 +66,14 @@
       "dueDate": "2026-12-03",
       "isRepeat": false,
       "assignedAt": "2026-12-02T11:47:13.132Z"
+    },
+    {
+      "assignmentId": "task_1796383399175_9x4spt",
+      "round": 1,
+      "title": "화정중 기출 풀기",
+      "dueDate": "2026-12-06",
+      "isRepeat": false,
+      "assignedAt": "2026-12-04T11:23:19.175Z"
     }
   ],
   "pendingSchedule": [],
@@ -77,6 +89,12 @@
       "title": "프린트 오답 하기",
       "assignedAt": "2026-12-02T11:47:13.132Z",
       "dueDate": "2026-12-03"
+    },
+    {
+      "assignmentId": "task_1796383399175_9x4spt",
+      "title": "화정중 기출 풀기",
+      "assignedAt": "2026-12-04T11:23:19.175Z",
+      "dueDate": "2026-12-06"
     }
   ],
   "myGrades": []

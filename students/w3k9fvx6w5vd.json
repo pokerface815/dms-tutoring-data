@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T14:03:11.607Z",
+  "generatedAt": "2026-12-06T12:47:26.066Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -421,11 +421,11 @@
     }
   ],
   "weekProgress": {
-    "total": 1,
-    "done": 1,
-    "percent": 100,
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-29"
+    "total": 0,
+    "done": 0,
+    "percent": 0,
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-06"
   },
   "teacherConfirms": {},
   "tasks": [],

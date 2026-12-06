@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T18:30:08.884Z",
+  "generatedAt": "2026-12-06T12:47:28.118Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -43,8 +43,8 @@
         }
       ],
       "completionRate": {
-        "done": 1,
-        "total": 1,
+        "done": 2,
+        "total": 2,
         "percent": 100
       },
       "noteStages": null
@@ -265,7 +265,7 @@
       "todaySec": 0,
       "weekSec": 8224,
       "monthSec": 8224,
-      "streak": 1,
+      "streak": 0,
       "bySubjectMonth": {
         "미적분1": 3010,
         "기하": 3634,

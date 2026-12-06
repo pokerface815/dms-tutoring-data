@@ -1,0 +1,31 @@
+{
+  "id": "ann_mxbeeytqu0wl",
+  "sentAt": "2026-12-06T14:26:21.669349+09:00",
+  "target": "both",
+  "message": "(페이지 링크 발송)",
+  "dry_run": false,
+  "results": [
+    {
+      "name": "박은준",
+      "type": "student",
+      "ok": true
+    },
+    {
+      "name": "박은준",
+      "type": "parent",
+      "ok": true
+    },
+    {
+      "name": "고승민",
+      "type": "student",
+      "ok": true
+    },
+    {
+      "name": "고승민",
+      "type": "parent",
+      "ok": true
+    }
+  ],
+  "okCount": 4,
+  "failCount": 0
+}

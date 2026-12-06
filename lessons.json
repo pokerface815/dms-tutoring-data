@@ -1190,13 +1190,13 @@
   },
   {
     "id": "lesson_1796534829237_tw4x8h",
-    "classId": "cls_1796534800258_7k5t3h",
     "date": "2026-12-06",
+    "classId": "cls_1796534800258_7k5t3h",
     "content": "복소수의 개념 및 사칙연산",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxbega0l",
     "createdAt": "2026-12-06T05:27:09.237Z",
-    "updatedAt": "2026-12-06T05:27:09.237Z"
+    "important": false,
+    "updatedAt": "2026-12-06T05:27:09.237Z",
+    "taskBatchId": "t_mxbega0l",
+    "studentNotes": []
   }
 ]

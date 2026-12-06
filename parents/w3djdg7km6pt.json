@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T14:27:05.094Z",
+  "generatedAt": "2026-12-06T13:51:21.707Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -12,6 +12,23 @@
       "ym": "2026-12",
       "label": "2026년 12월",
       "lessons": [
+        {
+          "date": "2026-12-04",
+          "weekday": "금",
+          "className": "",
+          "content": "",
+          "task": "",
+          "taskDue": "",
+          "myNote": "",
+          "extraAssignments": [
+            {
+              "title": "화정중 기출 풀기",
+              "dueDate": "2026-12-06",
+              "isConfirmed": true
+            }
+          ],
+          "hasLesson": false
+        },
         {
           "date": "2026-12-02",
           "weekday": "수",
@@ -30,7 +47,11 @@
           "hasLesson": false
         }
       ],
-      "completionRate": null,
+      "completionRate": {
+        "done": 1,
+        "total": 1,
+        "percent": 100
+      },
       "noteStages": null
     },
     {

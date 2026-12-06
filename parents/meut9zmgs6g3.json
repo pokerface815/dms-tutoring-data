@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-14T13:57:26.504Z",
+  "generatedAt": "2026-12-06T12:47:41.221Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -8,6 +8,30 @@
     "grade": "고2"
   },
   "months": [
+    {
+      "ym": "2026-12",
+      "label": "2026년 12월",
+      "lessons": [
+        {
+          "date": "2026-12-04",
+          "weekday": "금",
+          "className": "토,일 2시",
+          "content": "미적분1 정적분의 활용 (~ 230쪽)",
+          "task": "연습문제 풀이",
+          "taskDue": "2026-12-05",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        }
+      ],
+      "completionRate": {
+        "done": 1,
+        "total": 1,
+        "percent": 100
+      },
+      "noteStages": null
+    },
     {
       "ym": "2026-06",
       "label": "2026년 6월",

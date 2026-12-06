@@ -177,5 +177,13 @@
     "order": 21,
     "createdAt": "2026-12-06T05:26:40.258Z",
     "showInParent": true
+  },
+  {
+    "id": "cls_1796569327103_swibug",
+    "name": "김연주 개별",
+    "memo": "",
+    "showInParent": true,
+    "order": 22,
+    "createdAt": "2026-12-06T15:02:07.103Z"
   }
 ]

@@ -173,30 +173,30 @@
     "id": "cls_1796534800258_7k5t3h",
     "memo": "",
     "name": "월,수,금_5시 중3",
+    "slot": 0,
     "order": 21,
     "createdAt": "2026-12-06T05:26:40.258Z",
-    "showInParent": true,
-    "slot": 0,
-    "lessonSlot": 0
+    "lessonSlot": 0,
+    "showInParent": true
   },
   {
     "id": "cls_1796569327103_swibug",
-    "name": "김연주 개별",
     "memo": "",
-    "showInParent": true,
+    "name": "김연주 개별",
+    "slot": 6,
     "order": 22,
     "createdAt": "2026-12-06T15:02:07.103Z",
-    "slot": 6,
-    "lessonSlot": 8
+    "lessonSlot": 8,
+    "showInParent": true
   },
   {
     "id": "cls_1796569386701_jegg7i",
-    "name": "이채윤 개별",
     "memo": "",
-    "showInParent": true,
+    "name": "이채윤 개별",
+    "slot": 9,
     "order": 23,
     "createdAt": "2026-12-06T15:03:06.701Z",
-    "slot": 9,
-    "lessonSlot": 11
+    "lessonSlot": 11,
+    "showInParent": true
   }
 ]

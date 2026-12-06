@@ -1,0 +1,94 @@
+[
+  {
+    "run_at": "2026-12-06T16:00:53.802106+09:00",
+    "dry_run": false,
+    "test_mode": false,
+    "summary": {
+      "sent": 8,
+      "failed": 0,
+      "total": 8
+    },
+    "entries": [
+      {
+        "student_id": "s_1778404886523_0ag055",
+        "student_name": "박다인",
+        "category": "overdue",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-3505",
+        "text_length": 36,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1778638262495_alq1jg",
+        "student_name": "이현승",
+        "category": "overdue",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-9592",
+        "text_length": 38,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1780190418387_a11waf",
+        "student_name": "문대승",
+        "category": "today",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-7661",
+        "text_length": 45,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1780190418387_a11waf",
+        "student_name": "문대승",
+        "category": "today",
+        "recipient_type": "parent",
+        "to_number_masked": "010-****-7661",
+        "text_length": 53,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1780314459772_frngyj",
+        "student_name": "고승민",
+        "category": "task",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-3822",
+        "text_length": 25,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1790074374851_96xx1y",
+        "student_name": "장하늘",
+        "category": "today",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-6785",
+        "text_length": 32,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1795685308557_y6l5pv",
+        "student_name": "이채윤",
+        "category": "task",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-6303",
+        "text_length": 23,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1795685308557_y6l5pv",
+        "student_name": "이채윤",
+        "category": "task",
+        "recipient_type": "parent",
+        "to_number_masked": "010-****-6303",
+        "text_length": 57,
+        "dry_run": false,
+        "result": "sent"
+      }
+    ]
+  }
+]

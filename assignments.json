@@ -4651,9 +4651,11 @@
       },
       {
         "stage": 4,
-        "doneAt": null,
+        "doneAt": "2026-12-06T07:44:44.578Z",
         "planned": "2026-12-05",
-        "actualDone": false
+        "actualDone": true,
+        "missed": false,
+        "missedAt": null
       }
     ],
     "createdAt": "2026-11-14T09:47:01.454Z",
@@ -4691,9 +4693,11 @@
       },
       {
         "stage": 4,
-        "doneAt": null,
+        "doneAt": "2026-12-06T07:44:47.724Z",
         "planned": "2026-12-05",
-        "actualDone": false
+        "actualDone": true,
+        "missed": false,
+        "missedAt": null
       }
     ],
     "createdAt": "2026-11-14T13:57:10.382Z",

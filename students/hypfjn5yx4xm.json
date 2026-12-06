@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T12:47:49.129Z",
+  "generatedAt": "2026-12-06T13:51:23.691Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -157,6 +157,15 @@
         "lectureTitle": "2시 수업 - 미적분1 개념 강의_개념루트 (26년 7~10월)_완강",
         "sessionCount": 1,
         "lastWatchedAt": "2026-11-04T13:18:55.697Z"
+      },
+      "kasz-xd3GC8": {
+        "lectureId": "lec_ms3cw1y06x4",
+        "videoTitle": "기하-2-4 평면과 평면의 위치 관계",
+        "durationSec": 323,
+        "lastPosition": 0,
+        "lectureTitle": "(2022개정) 기하",
+        "sessionCount": 1,
+        "lastWatchedAt": "2026-12-05T13:09:13.827Z"
       },
       "okVxIoEMccc": {
         "lectureId": "lec_mqkscmibfht",

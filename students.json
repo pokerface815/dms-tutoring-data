@@ -865,10 +865,18 @@
     "name": "김연주",
     "grade": "중3",
     "school": "지산중",
-    "classes": [],
+    "classes": [
+      "cls_1796569327103_swibug"
+    ],
     "pageCode": "esqswvzhpezk",
     "parentPhone": "010-6309-6848",
-    "classHistory": [],
+    "classHistory": [
+      {
+        "classId": "cls_1796569327103_swibug",
+        "from": "2026-12-07",
+        "to": null
+      }
+    ],
     "notifyParent": true,
     "showMakeNote": true,
     "studentPhone": "010-4642-6848",

@@ -169,5 +169,13 @@
     "order": 20,
     "createdAt": "2026-09-22T10:52:37.169Z",
     "lessonSlot": 5
+  },
+  {
+    "id": "cls_1796534800258_7k5t3h",
+    "name": "월,수,금_5시 중3",
+    "memo": "",
+    "showInParent": true,
+    "order": 21,
+    "createdAt": "2026-12-06T05:26:40.258Z"
   }
 ]

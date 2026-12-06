@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T14:03:23.869Z",
+  "generatedAt": "2026-12-06T12:47:47.160Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -370,6 +370,18 @@
       "assignmentId": "a_1794664630382_h5w8kp",
       "noteName": "박다인_올림포스 기출_6, 7, 8단원",
       "subject": "미적분Ⅰ",
+      "round": 4,
+      "plannedDate": "2026-12-05",
+      "done": true,
+      "doneAt": "2026-12-06T07:44:47.724Z",
+      "missed": false,
+      "missedAt": null,
+      "doneType": "submitted"
+    },
+    {
+      "assignmentId": "a_1794664630382_h5w8kp",
+      "noteName": "박다인_올림포스 기출_6, 7, 8단원",
+      "subject": "미적분Ⅰ",
       "round": 3,
       "plannedDate": "2026-11-21",
       "done": true,
@@ -713,42 +725,18 @@
       "missed": false,
       "missedAt": null,
       "doneType": "submitted"
-    },
-    {
-      "assignmentId": "a_1779527476621_8ztsaj",
-      "noteName": "박다인_수매씽 유형_삼각함수의 활용(~1546번)",
-      "subject": "대수",
-      "round": 1,
-      "plannedDate": "2026-05-23",
-      "done": true,
-      "doneAt": "2026-05-23T12:48:10.106Z",
-      "missed": false,
-      "missedAt": null,
-      "doneType": "submitted"
     }
   ],
   "weekProgress": {
-    "total": 0,
-    "done": 0,
-    "percent": 0,
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-29"
+    "total": 1,
+    "done": 1,
+    "percent": 100,
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-06"
   },
   "teacherConfirms": {},
   "tasks": [],
-  "pendingSchedule": [
-    {
-      "assignmentId": "a_1794664630382_h5w8kp",
-      "noteName": "박다인_올림포스 기출_6, 7, 8단원",
-      "subject": "미적분Ⅰ",
-      "round": 4,
-      "plannedDate": "2026-12-05",
-      "done": false,
-      "doneAt": null,
-      "missed": false,
-      "missedAt": null
-    }
-  ],
+  "pendingSchedule": [],
   "taskDefs": [],
   "myGrades": [
     {

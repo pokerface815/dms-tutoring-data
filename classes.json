@@ -162,11 +162,12 @@
   {
     "id": "cls_1790074357169_fmjal9",
     "memo": "",
-    "name": "장하늘 개인",
+    "name": "장하늘 개별",
     "slot": 5,
     "order": 20,
     "createdAt": "2026-09-22T10:52:37.169Z",
-    "lessonSlot": 5
+    "lessonSlot": 5,
+    "showInParent": true
   },
   {
     "id": "cls_1796534800258_7k5t3h",

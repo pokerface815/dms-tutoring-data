@@ -553,7 +553,8 @@
     "grade": "중3",
     "school": "",
     "classes": [
-      "cls_1780311125071_i1638e"
+      "cls_1780311125071_i1638e",
+      "cls_1796534800258_7k5t3h"
     ],
     "pageCode": "t644dsvutyb8",
     "parentPhone": "010-2057-3822",
@@ -562,6 +563,11 @@
         "to": null,
         "from": "",
         "classId": "cls_1780311125071_i1638e"
+      },
+      {
+        "classId": "cls_1796534800258_7k5t3h",
+        "from": "2026-12-06",
+        "to": null
       }
     ],
     "notifyParent": false,
@@ -584,7 +590,8 @@
     "grade": "중3",
     "school": "살레시오중",
     "classes": [
-      "cls_1780311125071_i1638e"
+      "cls_1780311125071_i1638e",
+      "cls_1796534800258_7k5t3h"
     ],
     "pageCode": "3dqm5z9tex4t",
     "parentPhone": "010-8789-0207",
@@ -598,6 +605,11 @@
         "to": "2026-07-28",
         "from": "",
         "classId": "cls_1780910683163_gtovnl"
+      },
+      {
+        "classId": "cls_1796534800258_7k5t3h",
+        "from": "2026-12-06",
+        "to": null
       }
     ],
     "notifyParent": false,

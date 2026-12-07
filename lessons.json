@@ -1198,5 +1198,16 @@
     "updatedAt": "2026-12-06T05:27:09.237Z",
     "taskBatchId": "t_mxbega0l",
     "studentNotes": []
+  },
+  {
+    "id": "lesson_1796625208463_41g6ik",
+    "classId": "cls_1796569327103_swibug",
+    "date": "2026-12-04",
+    "content": "원과 직선의 위치관계, 접선의 방정식 구하기",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-07T06:33:28.463Z",
+    "updatedAt": "2026-12-07T06:33:28.463Z"
   }
 ]

@@ -5249,5 +5249,16 @@
     "dueDate": "2026-12-07",
     "studentId": "s_1780314459772_frngyj",
     "assignedAt": "2026-12-07T09:32:29.926Z"
+  },
+  {
+    "id": "task_1796644531880_i18l0c",
+    "type": "task",
+    "studentId": "s_1796024689212_wvwzin",
+    "title": "유형편 원의 방정식 앞부분 풀어오기",
+    "dueDate": "2026-12-09",
+    "assignedAt": "2026-12-07T11:55:31.880Z",
+    "batchId": "t_mxd7rl48",
+    "repeat": null,
+    "fromLesson": "lesson_1796637919600_vxt12s"
   }
 ]

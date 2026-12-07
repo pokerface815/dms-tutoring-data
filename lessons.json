@@ -1236,5 +1236,16 @@
         "studentId": "s_1780314459772_frngyj"
       }
     ]
+  },
+  {
+    "id": "lesson_1796637919600_vxt12s",
+    "classId": "cls_1796569327103_swibug",
+    "date": "2026-12-07",
+    "content": "과제 질문 + 도형의 이동",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-07T10:05:19.600Z",
+    "updatedAt": "2026-12-07T10:05:19.600Z"
   }
 ]

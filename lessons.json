@@ -1247,5 +1247,16 @@
     "taskBatchId": "t_mxd7rl48",
     "createdAt": "2026-12-07T10:05:19.600Z",
     "updatedAt": "2026-12-07T11:55:31.880Z"
+  },
+  {
+    "id": "lesson_1796645029029_nqtxt0",
+    "classId": "cls_1796569386701_jegg7i",
+    "date": "2026-12-07",
+    "content": "장덕중 시험지 풀이",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-07T12:03:49.029Z",
+    "updatedAt": "2026-12-07T12:03:49.029Z"
   }
 ]

@@ -5221,33 +5221,33 @@
   {
     "id": "task_1796635802934_vhvgrm",
     "type": "task",
-    "studentId": "s_1780314459772_frngyj",
     "title": "103쪽까지 풀어오기",
-    "dueDate": "2026-12-09",
-    "assignedAt": "2026-12-07T09:30:02.934Z",
-    "batchId": "t_mxd2khti",
     "repeat": null,
+    "batchId": "t_mxd2khti",
+    "dueDate": "2026-12-09",
+    "studentId": "s_1780314459772_frngyj",
+    "assignedAt": "2026-12-07T09:30:02.934Z",
     "fromLesson": "lesson_1796635802934_yv86cm"
   },
   {
     "id": "task_1796635802934_no1ue6",
     "type": "task",
-    "studentId": "s_1780633652940_9hqjzx",
     "title": "103쪽까지 풀어오기",
-    "dueDate": "2026-12-09",
-    "assignedAt": "2026-12-07T09:30:02.934Z",
-    "batchId": "t_mxd2khti",
     "repeat": null,
+    "batchId": "t_mxd2khti",
+    "dueDate": "2026-12-09",
+    "studentId": "s_1780633652940_9hqjzx",
+    "assignedAt": "2026-12-07T09:30:02.934Z",
     "fromLesson": "lesson_1796635802934_yv86cm"
   },
   {
     "id": "task_1796635949926_35ahro",
     "type": "task",
-    "studentId": "s_1780314459772_frngyj",
     "title": "밀린 과제 DM으로 인증하기",
-    "dueDate": "2026-12-07",
-    "assignedAt": "2026-12-07T09:32:29.926Z",
+    "repeat": null,
     "batchId": "t_mxd2nn8m",
-    "repeat": null
+    "dueDate": "2026-12-07",
+    "studentId": "s_1780314459772_frngyj",
+    "assignedAt": "2026-12-07T09:32:29.926Z"
   }
 ]

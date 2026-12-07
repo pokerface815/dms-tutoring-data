@@ -5217,5 +5217,27 @@
     "studentId": "s_1780633652940_9hqjzx",
     "assignedAt": "2026-12-06T05:27:09.237Z",
     "fromLesson": "lesson_1796534829237_tw4x8h"
+  },
+  {
+    "id": "task_1796635802934_vhvgrm",
+    "type": "task",
+    "studentId": "s_1780314459772_frngyj",
+    "title": "103쪽까지 풀어오기",
+    "dueDate": "2026-12-09",
+    "assignedAt": "2026-12-07T09:30:02.934Z",
+    "batchId": "t_mxd2khti",
+    "repeat": null,
+    "fromLesson": "lesson_1796635802934_yv86cm"
+  },
+  {
+    "id": "task_1796635802934_no1ue6",
+    "type": "task",
+    "studentId": "s_1780633652940_9hqjzx",
+    "title": "103쪽까지 풀어오기",
+    "dueDate": "2026-12-09",
+    "assignedAt": "2026-12-07T09:30:02.934Z",
+    "batchId": "t_mxd2khti",
+    "repeat": null,
+    "fromLesson": "lesson_1796635802934_yv86cm"
   }
 ]

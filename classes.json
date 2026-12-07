@@ -57,11 +57,11 @@
     "name": "조예나 개별",
     "slot": 2,
     "order": 10,
+    "endedAt": 1796625261978,
+    "archived": true,
     "createdAt": "2026-06-01T10:48:03.451Z",
     "lessonSlot": 2,
-    "showInParent": true,
-    "archived": true,
-    "endedAt": 1796625261978
+    "showInParent": true
   },
   {
     "id": "cls_1780311125071_i1638e",

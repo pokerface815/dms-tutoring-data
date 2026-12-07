@@ -1209,5 +1209,16 @@
     "taskBatchId": null,
     "createdAt": "2026-12-07T06:33:28.463Z",
     "updatedAt": "2026-12-07T06:33:28.463Z"
+  },
+  {
+    "id": "lesson_1796625222641_mg65tz",
+    "classId": "cls_1796569327103_swibug",
+    "date": "2026-12-02",
+    "content": "원의 방정식 기본 개념",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-07T06:33:42.641Z",
+    "updatedAt": "2026-12-07T06:33:42.641Z"
   }
 ]

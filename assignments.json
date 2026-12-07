@@ -5239,5 +5239,15 @@
     "batchId": "t_mxd2khti",
     "repeat": null,
     "fromLesson": "lesson_1796635802934_yv86cm"
+  },
+  {
+    "id": "task_1796635949926_35ahro",
+    "type": "task",
+    "studentId": "s_1780314459772_frngyj",
+    "title": "밀린 과제 DM으로 인증하기",
+    "dueDate": "2026-12-07",
+    "assignedAt": "2026-12-07T09:32:29.926Z",
+    "batchId": "t_mxd2nn8m",
+    "repeat": null
   }
 ]

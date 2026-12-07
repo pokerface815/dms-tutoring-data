@@ -1226,10 +1226,15 @@
     "classId": "cls_1796534800258_7k5t3h",
     "date": "2026-12-07",
     "content": "켤레복소수의 성질 (~103쪽)",
-    "studentNotes": [],
+    "studentNotes": [
+      {
+        "studentId": "s_1780314459772_frngyj",
+        "note": "덜한 과제는 오늘까지 확인 받기"
+      }
+    ],
     "important": false,
     "taskBatchId": "t_mxd2khti",
     "createdAt": "2026-12-07T09:30:02.934Z",
-    "updatedAt": "2026-12-07T09:30:02.934Z"
+    "updatedAt": "2026-12-07T09:32:07.959Z"
   }
 ]

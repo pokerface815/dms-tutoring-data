@@ -4845,9 +4845,11 @@
       },
       {
         "stage": 4,
-        "doneAt": null,
+        "doneAt": "2026-12-08T12:28:25.124Z",
         "planned": "2026-12-08",
-        "actualDone": false
+        "actualDone": true,
+        "missed": false,
+        "missedAt": null
       }
     ],
     "createdAt": "2026-11-17T11:54:19.917Z",

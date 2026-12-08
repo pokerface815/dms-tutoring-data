@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T08:11:26.805Z",
+  "generatedAt": "2026-12-08T12:28:35.731Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -12,6 +12,24 @@
       "ym": "2026-12",
       "label": "2026년 12월",
       "lessons": [
+        {
+          "date": "2026-12-07",
+          "weekday": "월",
+          "className": "월,수,금_5시 중3",
+          "content": "켤레복소수의 성질 (~103쪽)",
+          "task": "103쪽까지 풀어오기",
+          "taskDue": "2026-12-09",
+          "myNote": "덜한 과제는 오늘까지 확인 받기",
+          "important": false,
+          "extraAssignments": [
+            {
+              "title": "밀린 과제 DM으로 인증하기",
+              "dueDate": "2026-12-07",
+              "isConfirmed": false
+            }
+          ],
+          "hasLesson": true
+        },
         {
           "date": "2026-12-06",
           "weekday": "일",
@@ -25,7 +43,11 @@
           "hasLesson": true
         }
       ],
-      "completionRate": null,
+      "completionRate": {
+        "done": 0,
+        "total": 2,
+        "percent": 0
+      },
       "noteStages": null
     },
     {

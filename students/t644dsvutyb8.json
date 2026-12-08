@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T08:11:24.318Z",
+  "generatedAt": "2026-12-08T12:28:33.779Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -53,6 +53,12 @@
       "missedAt": "2026-12-07T08:11:17.935Z",
       "confirmed": false,
       "confirmedAt": null
+    },
+    "task_1796635949926_35ahro__1": {
+      "missed": true,
+      "missedAt": "2026-12-08T12:28:31.506Z",
+      "confirmed": false,
+      "confirmedAt": null
     }
   },
   "tasks": [
@@ -79,6 +85,22 @@
       "dueDate": "2026-12-07",
       "isRepeat": false,
       "assignedAt": "2026-12-06T05:27:09.237Z"
+    },
+    {
+      "assignmentId": "task_1796635949926_35ahro",
+      "round": 1,
+      "title": "밀린 과제 DM으로 인증하기",
+      "dueDate": "2026-12-07",
+      "isRepeat": false,
+      "assignedAt": "2026-12-07T09:32:29.926Z"
+    },
+    {
+      "assignmentId": "task_1796635802934_vhvgrm",
+      "round": 1,
+      "title": "103쪽까지 풀어오기",
+      "dueDate": "2026-12-09",
+      "isRepeat": false,
+      "assignedAt": "2026-12-07T09:30:02.934Z"
     }
   ],
   "pendingSchedule": [],
@@ -99,6 +121,18 @@
       "assignmentId": "task_1796534829237_y95c72",
       "title": "진도부분까지 풀어오기",
       "assignedAt": "2026-12-06T05:27:09.237Z",
+      "dueDate": "2026-12-07"
+    },
+    {
+      "assignmentId": "task_1796635802934_vhvgrm",
+      "title": "103쪽까지 풀어오기",
+      "assignedAt": "2026-12-07T09:30:02.934Z",
+      "dueDate": "2026-12-09"
+    },
+    {
+      "assignmentId": "task_1796635949926_35ahro",
+      "title": "밀린 과제 DM으로 인증하기",
+      "assignedAt": "2026-12-07T09:32:29.926Z",
       "dueDate": "2026-12-07"
     }
   ],

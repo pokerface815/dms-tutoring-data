@@ -5262,5 +5262,16 @@
     "studentId": "s_1796024689212_wvwzin",
     "assignedAt": "2026-12-07T11:55:31.880Z",
     "fromLesson": "lesson_1796637919600_vxt12s"
+  },
+  {
+    "id": "task_1796815848403_we52ty",
+    "type": "task",
+    "studentId": "s_1796024689212_wvwzin",
+    "title": "도형의 방정식 전체 프린트",
+    "dueDate": "2026-12-11",
+    "assignedAt": "2026-12-09T11:30:48.402Z",
+    "batchId": "t_mxg1rhsj",
+    "repeat": null,
+    "fromLesson": "lesson_1796815848402_40lvtg"
   }
 ]

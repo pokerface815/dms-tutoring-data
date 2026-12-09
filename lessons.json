@@ -1239,24 +1239,24 @@
   },
   {
     "id": "lesson_1796637919600_vxt12s",
-    "classId": "cls_1796569327103_swibug",
     "date": "2026-12-07",
+    "classId": "cls_1796569327103_swibug",
     "content": "과제 질문 + 도형의 이동",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxd7rl48",
     "createdAt": "2026-12-07T10:05:19.600Z",
-    "updatedAt": "2026-12-07T11:55:31.880Z"
+    "important": false,
+    "updatedAt": "2026-12-07T11:55:31.880Z",
+    "taskBatchId": "t_mxd7rl48",
+    "studentNotes": []
   },
   {
     "id": "lesson_1796645029029_nqtxt0",
-    "classId": "cls_1796569386701_jegg7i",
     "date": "2026-12-07",
+    "classId": "cls_1796569386701_jegg7i",
     "content": "장덕중 시험지 풀이",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": null,
     "createdAt": "2026-12-07T12:03:49.029Z",
-    "updatedAt": "2026-12-07T12:03:49.029Z"
+    "important": false,
+    "updatedAt": "2026-12-07T12:03:49.029Z",
+    "taskBatchId": null,
+    "studentNotes": []
   }
 ]

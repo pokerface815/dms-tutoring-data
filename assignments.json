@@ -4846,10 +4846,10 @@
       {
         "stage": 4,
         "doneAt": "2026-12-08T12:28:25.124Z",
-        "planned": "2026-12-08",
-        "actualDone": true,
         "missed": false,
-        "missedAt": null
+        "planned": "2026-12-08",
+        "missedAt": null,
+        "actualDone": true
       }
     ],
     "createdAt": "2026-11-17T11:54:19.917Z",
@@ -5255,12 +5255,12 @@
   {
     "id": "task_1796644531880_i18l0c",
     "type": "task",
-    "studentId": "s_1796024689212_wvwzin",
     "title": "유형편 원의 방정식 앞부분 풀어오기",
-    "dueDate": "2026-12-09",
-    "assignedAt": "2026-12-07T11:55:31.880Z",
-    "batchId": "t_mxd7rl48",
     "repeat": null,
+    "batchId": "t_mxd7rl48",
+    "dueDate": "2026-12-09",
+    "studentId": "s_1796024689212_wvwzin",
+    "assignedAt": "2026-12-07T11:55:31.880Z",
     "fromLesson": "lesson_1796637919600_vxt12s"
   }
 ]

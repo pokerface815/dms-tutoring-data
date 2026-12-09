@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-09T06:08:03.155Z",
+  "showCompletionRate": true,
+  "showNoteStages": true,
+  "student": {
+    "name": "김연주",
+    "grade": "중3"
+  },
+  "months": [
+    {
+      "ym": "2026-12",
+      "label": "2026년 12월",
+      "lessons": [
+        {
+          "date": "2026-12-07",
+          "weekday": "월",
+          "className": "김연주 개별",
+          "content": "과제 질문 + 도형의 이동",
+          "task": "유형편 원의 방정식 앞부분 풀어오기",
+          "taskDue": "2026-12-09",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        }
+      ],
+      "completionRate": null,
+      "noteStages": null
+    }
+  ],
+  "tests": [],
+  "effortLogs": null,
+  "academyEvents": [
+    {
+      "id": "ae_1783415129025_5edyn",
+      "date": "2026-08-01",
+      "type": "closed",
+      "title": "학원 방학",
+      "images": [],
+      "target": {
+        "kind": "all"
+      },
+      "content": "",
+      "endDate": "2026-08-05",
+      "createdAt": "2026-07-07T09:05:29.025Z",
+      "updatedAt": "2026-07-07T09:38:04.506Z"
+    }
+  ]
+}

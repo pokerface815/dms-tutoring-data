@@ -1258,5 +1258,16 @@
     "updatedAt": "2026-12-07T12:03:49.029Z",
     "taskBatchId": null,
     "studentNotes": []
+  },
+  {
+    "id": "lesson_1796815848402_40lvtg",
+    "classId": "cls_1796569327103_swibug",
+    "date": "2026-12-09",
+    "content": "도형의 방정식 마무리",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": "t_mxg1rhsj",
+    "createdAt": "2026-12-09T11:30:48.402Z",
+    "updatedAt": "2026-12-09T11:30:48.402Z"
   }
 ]

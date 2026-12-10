@@ -1,0 +1,44 @@
+[
+  {
+    "run_at": "2026-12-10T16:00:48.543003+09:00",
+    "dry_run": false,
+    "test_mode": false,
+    "summary": {
+      "sent": 3,
+      "failed": 0,
+      "total": 3
+    },
+    "entries": [
+      {
+        "student_id": "s_1780314459772_frngyj",
+        "student_name": "고승민",
+        "category": "task",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-3822",
+        "text_length": 25,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1796024689212_wvwzin",
+        "student_name": "김연주",
+        "category": "task",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-6848",
+        "text_length": 28,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1796024689212_wvwzin",
+        "student_name": "김연주",
+        "category": "task",
+        "recipient_type": "parent",
+        "to_number_masked": "010-****-6848",
+        "text_length": 57,
+        "dry_run": false,
+        "result": "sent"
+      }
+    ]
+  }
+]

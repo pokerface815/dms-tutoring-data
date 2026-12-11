@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T12:47:28.118Z",
+  "generatedAt": "2026-12-11T10:10:48.439Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -263,7 +263,7 @@
     "uploadedAt": "2026-12-03T14:43:56.627Z",
     "summary": {
       "todaySec": 0,
-      "weekSec": 8224,
+      "weekSec": 0,
       "monthSec": 8224,
       "streak": 0,
       "bySubjectMonth": {

@@ -1280,5 +1280,16 @@
     "taskBatchId": null,
     "createdAt": "2026-12-11T08:53:55.326Z",
     "updatedAt": "2026-12-11T08:53:55.326Z"
+  },
+  {
+    "id": "lesson_1796979257764_aquhk4",
+    "classId": "cls_1796534800258_7k5t3h",
+    "date": "2026-12-11",
+    "content": "공통수학1 처음부터 진도부분까지 테스트",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-11T08:54:17.764Z",
+    "updatedAt": "2026-12-11T08:54:17.764Z"
   }
 ]

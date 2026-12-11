@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T09:19:41.784Z",
+  "generatedAt": "2026-12-11T12:34:23.493Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -19,7 +19,7 @@
           "content": "공통수학1 처음부터 진도부분까지 전체 복습",
           "task": "",
           "taskDue": "",
-          "myNote": "",
+          "myNote": "오늘 못한 과제 검사는 일요일에 다시 한번 확인하겠습니다.",
           "important": false,
           "extraAssignments": [],
           "hasLesson": true

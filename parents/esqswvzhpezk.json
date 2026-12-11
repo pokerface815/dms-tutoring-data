@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T06:08:03.155Z",
+  "generatedAt": "2026-12-11T08:53:14.542Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -12,6 +12,18 @@
       "ym": "2026-12",
       "label": "2026년 12월",
       "lessons": [
+        {
+          "date": "2026-12-09",
+          "weekday": "수",
+          "className": "김연주 개별",
+          "content": "도형의 방정식 마무리",
+          "task": "도형의 방정식 전체 프린트",
+          "taskDue": "2026-12-11",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        },
         {
           "date": "2026-12-07",
           "weekday": "월",
@@ -25,7 +37,11 @@
           "hasLesson": true
         }
       ],
-      "completionRate": null,
+      "completionRate": {
+        "done": 1,
+        "total": 1,
+        "percent": 100
+      },
       "noteStages": null
     }
   ],

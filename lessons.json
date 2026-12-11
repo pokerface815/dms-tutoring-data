@@ -1261,40 +1261,40 @@
   },
   {
     "id": "lesson_1796815848402_40lvtg",
-    "classId": "cls_1796569327103_swibug",
     "date": "2026-12-09",
+    "classId": "cls_1796569327103_swibug",
     "content": "도형의 방정식 마무리",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxg1rhsj",
     "createdAt": "2026-12-09T11:30:48.402Z",
-    "updatedAt": "2026-12-09T11:30:48.402Z"
+    "important": false,
+    "updatedAt": "2026-12-09T11:30:48.402Z",
+    "taskBatchId": "t_mxg1rhsj",
+    "studentNotes": []
   },
   {
     "id": "lesson_1796979235326_r9f7ch",
-    "classId": "cls_1796534800258_7k5t3h",
     "date": "2026-12-09",
+    "classId": "cls_1796534800258_7k5t3h",
     "content": "두 학생 모두 결석.\n13일 일요일 2시에 보충 예정",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": null,
     "createdAt": "2026-12-11T08:53:55.326Z",
-    "updatedAt": "2026-12-11T08:53:55.326Z"
+    "important": false,
+    "updatedAt": "2026-12-11T08:53:55.326Z",
+    "taskBatchId": null,
+    "studentNotes": []
   },
   {
     "id": "lesson_1796979257764_aquhk4",
-    "classId": "cls_1796534800258_7k5t3h",
     "date": "2026-12-11",
+    "classId": "cls_1796534800258_7k5t3h",
     "content": "공통수학1 처음부터 진도부분까지 전체 복습",
+    "createdAt": "2026-12-11T08:54:17.764Z",
+    "important": false,
+    "updatedAt": "2026-12-11T09:20:18.356Z",
+    "taskBatchId": null,
     "studentNotes": [
       {
-        "studentId": "s_1780633652940_9hqjzx",
-        "note": "오늘 못한 과제 검사는 일요일에 다시 한번 확인하겠습니다."
+        "note": "오늘 못한 과제 검사는 일요일에 다시 한번 확인하겠습니다.",
+        "studentId": "s_1780633652940_9hqjzx"
       }
-    ],
-    "important": false,
-    "taskBatchId": null,
-    "createdAt": "2026-12-11T08:54:17.764Z",
-    "updatedAt": "2026-12-11T09:20:18.356Z"
+    ]
   }
 ]

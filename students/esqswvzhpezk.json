@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T06:08:00.668Z",
+  "generatedAt": "2026-12-11T08:53:12.188Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -38,10 +38,14 @@
   },
   "teacherConfirms": {
     "task_1796644531880_i18l0c__1": {
-      "comment": "잘 풀었고만ㅋㅋ 모르는거는 학원와서 같이 봐보자~",
-      "commentAt": "2026-12-09T06:07:54.610Z",
       "confirmed": true,
-      "confirmedAt": "2026-12-09T06:07:54.612Z"
+      "confirmedAt": "2026-12-09T06:08:14.507Z"
+    },
+    "task_1796815848403_we52ty__1": {
+      "comment": "잘 했어요. 모르는 문항은 학원에 와서 하게~",
+      "commentAt": "2026-12-11T08:53:06.216Z",
+      "confirmed": true,
+      "confirmedAt": "2026-12-11T08:53:06.217Z"
     }
   },
   "tasks": [
@@ -52,6 +56,14 @@
       "dueDate": "2026-12-09",
       "isRepeat": false,
       "assignedAt": "2026-12-07T11:55:31.880Z"
+    },
+    {
+      "assignmentId": "task_1796815848403_we52ty",
+      "round": 1,
+      "title": "도형의 방정식 전체 프린트",
+      "dueDate": "2026-12-11",
+      "isRepeat": false,
+      "assignedAt": "2026-12-09T11:30:48.402Z"
     }
   ],
   "pendingSchedule": [],
@@ -61,6 +73,12 @@
       "title": "유형편 원의 방정식 앞부분 풀어오기",
       "assignedAt": "2026-12-07T11:55:31.880Z",
       "dueDate": "2026-12-09"
+    },
+    {
+      "assignmentId": "task_1796815848403_we52ty",
+      "title": "도형의 방정식 전체 프린트",
+      "assignedAt": "2026-12-09T11:30:48.402Z",
+      "dueDate": "2026-12-11"
     }
   ],
   "myGrades": []

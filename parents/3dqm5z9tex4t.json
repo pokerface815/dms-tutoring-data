@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T04:52:14.171Z",
+  "generatedAt": "2026-12-11T09:19:41.784Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -8,6 +8,66 @@
     "grade": "중3"
   },
   "months": [
+    {
+      "ym": "2026-12",
+      "label": "2026년 12월",
+      "lessons": [
+        {
+          "date": "2026-12-11",
+          "weekday": "금",
+          "className": "월,수,금_5시 중3",
+          "content": "공통수학1 처음부터 진도부분까지 전체 복습",
+          "task": "",
+          "taskDue": "",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        },
+        {
+          "date": "2026-12-09",
+          "weekday": "수",
+          "className": "월,수,금_5시 중3",
+          "content": "두 학생 모두 결석.\n13일 일요일 2시에 보충 예정",
+          "task": "",
+          "taskDue": "",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        },
+        {
+          "date": "2026-12-07",
+          "weekday": "월",
+          "className": "월,수,금_5시 중3",
+          "content": "켤레복소수의 성질 (~103쪽)",
+          "task": "103쪽까지 풀어오기",
+          "taskDue": "2026-12-11",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        },
+        {
+          "date": "2026-12-06",
+          "weekday": "일",
+          "className": "월,수,금_5시 중3",
+          "content": "복소수의 개념 및 사칙연산",
+          "task": "진도부분까지 풀어오기",
+          "taskDue": "2026-12-07",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        }
+      ],
+      "completionRate": {
+        "done": 1,
+        "total": 1,
+        "percent": 100
+      },
+      "noteStages": null
+    },
     {
       "ym": "2026-07",
       "label": "2026년 7월",
@@ -162,15 +222,15 @@
   "academyEvents": [
     {
       "id": "ae_1783415129025_5edyn",
-      "type": "closed",
       "date": "2026-08-01",
-      "endDate": "2026-08-05",
+      "type": "closed",
       "title": "학원 방학",
-      "content": "",
+      "images": [],
       "target": {
         "kind": "all"
       },
-      "images": [],
+      "content": "",
+      "endDate": "2026-08-05",
       "createdAt": "2026-07-07T09:05:29.025Z",
       "updatedAt": "2026-07-07T09:38:04.506Z"
     }

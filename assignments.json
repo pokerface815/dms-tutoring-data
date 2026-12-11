@@ -5273,5 +5273,16 @@
     "studentId": "s_1796024689212_wvwzin",
     "assignedAt": "2026-12-09T11:30:48.402Z",
     "fromLesson": "lesson_1796815848402_40lvtg"
+  },
+  {
+    "id": "task_1796986479863_e6a675",
+    "type": "task",
+    "studentId": "s_1796024689212_wvwzin",
+    "title": "집합 영상 2개 보고 오기",
+    "dueDate": "2026-12-14",
+    "assignedAt": "2026-12-11T10:54:39.863Z",
+    "batchId": "t_mxivcpvb",
+    "repeat": null,
+    "fromLesson": "lesson_1796983874974_wvvhk4"
   }
 ]

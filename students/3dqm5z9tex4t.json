@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T09:19:39.653Z",
+  "generatedAt": "2026-12-11T12:34:21.087Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -60,12 +60,6 @@
     "task_1796534829237_y91t21__1": {
       "confirmed": true,
       "confirmedAt": "2026-12-07T08:07:18.137Z"
-    },
-    "task_1796635802934_no1ue6__1": {
-      "missed": true,
-      "missedAt": "2026-12-11T09:19:33.723Z",
-      "confirmed": false,
-      "confirmedAt": null
     }
   },
   "tasks": [

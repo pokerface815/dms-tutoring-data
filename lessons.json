@@ -1357,10 +1357,15 @@
     "classId": "cls_1796534800258_7k5t3h",
     "date": "2026-12-13",
     "content": "9일 수업에 대한 결석 보충\n진도부분까지 복습 프린트 마무리",
-    "studentNotes": [],
+    "studentNotes": [
+      {
+        "studentId": "s_1780633652940_9hqjzx",
+        "note": "다음 주 화, 목 중에 추가 보강"
+      }
+    ],
     "important": false,
     "taskBatchId": null,
     "createdAt": "2026-12-13T05:10:09.235Z",
-    "updatedAt": "2026-12-13T05:10:09.235Z"
+    "updatedAt": "2026-12-13T05:12:25.002Z"
   }
 ]

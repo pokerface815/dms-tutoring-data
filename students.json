@@ -216,79 +216,6 @@
     "showCompletionRate": true
   },
   {
-    "id": "s_1778397156600_clkd2u",
-    "days": [
-      "월",
-      "화",
-      "수",
-      "목",
-      "금",
-      "토",
-      "일"
-    ],
-    "memo": "",
-    "name": "서연준",
-    "class": "토,일 4시",
-    "grade": "고2",
-    "school": "살레시오고",
-    "classes": [
-      "cls_1780310061018_vay6zf"
-    ],
-    "flagged": false,
-    "pageCode": "y8jkzjbpkmfh",
-    "parentPhone": "010-9304-2159",
-    "classHistory": [
-      {
-        "to": null,
-        "from": "",
-        "classId": "cls_1780310061018_vay6zf"
-      }
-    ],
-    "notifyParent": false,
-    "showMakeNote": true,
-    "studentPhone": "010-2127-2159",
-    "notifyStudent": true,
-    "showNoteStages": true,
-    "showTestResults": true,
-    "showCompletionRate": true
-  },
-  {
-    "id": "s_1778402500926_7fxigp",
-    "days": [
-      "월",
-      "화",
-      "수",
-      "목",
-      "금",
-      "토",
-      "일"
-    ],
-    "memo": "",
-    "name": "정찬민",
-    "class": "토,일 6시",
-    "grade": "고2",
-    "school": "살레시오고",
-    "classes": [
-      "cls_1780310095581_j36rd5"
-    ],
-    "pageCode": "tke85bjzms8e",
-    "parentPhone": "010-9074-9243",
-    "classHistory": [
-      {
-        "to": null,
-        "from": "",
-        "classId": "cls_1780310095581_j36rd5"
-      }
-    ],
-    "notifyParent": false,
-    "showMakeNote": true,
-    "studentPhone": "010-4894-3873",
-    "notifyStudent": true,
-    "showNoteStages": true,
-    "showTestResults": true,
-    "showCompletionRate": true
-  },
-  {
     "id": "s_1778404886523_0ag055",
     "days": [
       "월",
@@ -319,42 +246,6 @@
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-3571-3505",
-    "notifyStudent": true,
-    "showNoteStages": true,
-    "showTestResults": true,
-    "showCompletionRate": true
-  },
-  {
-    "id": "s_1778638262495_alq1jg",
-    "days": [
-      "월",
-      "화",
-      "수",
-      "목",
-      "금",
-      "토",
-      "일"
-    ],
-    "memo": "",
-    "name": "이현승",
-    "class": "토,일 6시",
-    "grade": "고2",
-    "school": "살레시오고",
-    "classes": [
-      "cls_1780310095581_j36rd5"
-    ],
-    "pageCode": "h4257zsksm3h",
-    "parentPhone": "010-3974-0801",
-    "classHistory": [
-      {
-        "to": null,
-        "from": "",
-        "classId": "cls_1780310095581_j36rd5"
-      }
-    ],
-    "notifyParent": false,
-    "showMakeNote": true,
-    "studentPhone": "010-7654-9592",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
@@ -616,77 +507,6 @@
     "showMakeNote": true,
     "studentPhone": "010-8251-4407",
     "notifyStudent": false,
-    "showNoteStages": true,
-    "showTestResults": true,
-    "showCompletionRate": true
-  },
-  {
-    "id": "s_1780825523674_8dwstz",
-    "days": [
-      "월",
-      "화",
-      "수",
-      "목",
-      "금",
-      "토",
-      "일"
-    ],
-    "memo": "",
-    "name": "정시우",
-    "grade": "고2",
-    "school": "살레시오고",
-    "classes": [
-      "cls_1780310095581_j36rd5"
-    ],
-    "pageCode": "jh4b29p5qwtn",
-    "parentPhone": "010-4496-0579",
-    "classHistory": [
-      {
-        "to": null,
-        "from": "",
-        "classId": "cls_1780310095581_j36rd5"
-      }
-    ],
-    "notifyParent": false,
-    "showMakeNote": true,
-    "studentPhone": "010-4092-0577",
-    "notifyStudent": true,
-    "showNoteStages": true,
-    "showTestResults": true,
-    "showCompletionRate": true
-  },
-  {
-    "id": "s_1780825552050_3a3ma5",
-    "days": [
-      "월",
-      "화",
-      "수",
-      "목",
-      "금",
-      "토",
-      "일"
-    ],
-    "memo": "",
-    "name": "노태원",
-    "grade": "고2",
-    "school": "살레시오고",
-    "classes": [
-      "cls_1780310095581_j36rd5"
-    ],
-    "flagged": false,
-    "pageCode": "mpxq2gey9jpc",
-    "parentPhone": "010-5289-0633",
-    "classHistory": [
-      {
-        "to": null,
-        "from": "",
-        "classId": "cls_1780310095581_j36rd5"
-      }
-    ],
-    "notifyParent": false,
-    "showMakeNote": true,
-    "studentPhone": "010-5891-0633",
-    "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
     "showCompletionRate": true

@@ -68,74 +68,6 @@
     "studentId": "s_1777547047005_uo92w5"
   },
   {
-    "id": "a_1778397172629_i82xie",
-    "noteId": "note_1778397045620_c4un66",
-    "subject": "대수",
-    "noteName": "서연준_개념루트_삼각함수의 그래프",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-10T08:47:17.235Z",
-        "planned": "2026-05-10",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-11T12:06:43.113Z",
-        "planned": "2026-05-11",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-17T13:17:10.109Z",
-        "planned": "2026-05-17",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-07T08:18:33.016Z",
-        "planned": "2026-06-07",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-10T07:12:52.629Z",
-    "studentId": "s_1778397156600_clkd2u"
-  },
-  {
-    "id": "a_1778402514957_22si70",
-    "noteId": "note_1778402175321_dg1zvn",
-    "subject": "대수",
-    "noteName": "정찬민_개념루트_삼각함수의 그래프",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-10T08:47:18.287Z",
-        "planned": "2026-05-10",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-11T12:06:42.084Z",
-        "planned": "2026-05-11",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-17T13:17:10.658Z",
-        "planned": "2026-05-17",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-07T08:18:33.727Z",
-        "planned": "2026-06-07",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-10T08:41:54.957Z",
-    "studentId": "s_1778402500926_7fxigp"
-  },
-  {
     "id": "a_1778404955321_ulqgty",
     "noteId": "note_1778404843386_39t2hb",
     "subject": "대수",
@@ -238,40 +170,6 @@
     "studentId": "s_1777547047005_uo92w5"
   },
   {
-    "id": "a_1778638358032_1cfx1z",
-    "noteId": "note_1778638095375_kzehjj",
-    "subject": "대수",
-    "noteName": "이현승_자이스토리_삼각함수의 그래프( ~F115)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-13T10:27:26.869Z",
-        "planned": "2026-05-13",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-14T14:20:48.710Z",
-        "planned": "2026-05-14",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-20T11:46:07.969Z",
-        "planned": "2026-05-20",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-10T10:41:53.333Z",
-        "planned": "2026-06-10",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-13T02:12:38.032Z",
-    "studentId": "s_1778638262495_alq1jg"
-  },
-  {
     "id": "a_1778849252765_2tk887",
     "noteId": "note_1778848237871_3wph7e",
     "subject": "대수",
@@ -338,74 +236,6 @@
     ],
     "createdAt": "2026-05-16T05:11:46.804Z",
     "studentId": "s_1778908285779_1cmzde"
-  },
-  {
-    "id": "a_1778915661771_axjpq8",
-    "noteId": "note_1778915645930_ci0smq",
-    "subject": "대수",
-    "noteName": "서연준_개념루트_사이법칙( ~ 547번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-17T08:09:13.755Z",
-        "planned": "2026-05-16",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-18T12:46:26.244Z",
-        "planned": "2026-05-18",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-23T12:48:04.469Z",
-        "planned": "2026-05-23",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-06T12:01:35.561Z",
-        "planned": "2026-06-06",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-16T07:14:21.771Z",
-    "studentId": "s_1778397156600_clkd2u"
-  },
-  {
-    "id": "a_1778916148104_r5ncp4",
-    "noteId": "note_1778916137282_ozt8eb",
-    "subject": "대수",
-    "noteName": "정찬민_개념루트_삼각함수의 그래프( ~500번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-17T08:09:14.447Z",
-        "planned": "2026-05-16",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-18T12:46:27.777Z",
-        "planned": "2026-05-18",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-23T12:48:05.081Z",
-        "planned": "2026-05-23",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-06T12:01:38.426Z",
-        "planned": "2026-06-06",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-16T07:22:28.104Z",
-    "studentId": "s_1778402500926_7fxigp"
   },
   {
     "id": "a_1778926017708_ls6p14",
@@ -576,40 +406,6 @@
     ],
     "createdAt": "2026-05-17T10:05:39.753Z",
     "studentId": "s_1777538277049_9le2r7"
-  },
-  {
-    "id": "a_1779015437718_uv3779",
-    "noteId": "note_1779015423745_gqhd1n",
-    "subject": "대수",
-    "noteName": "정찬민_개념루트_삼각함수의 그래프( ~ 521번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-17T13:17:16.541Z",
-        "planned": "2026-05-17",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-19T16:10:32.407Z",
-        "planned": "2026-05-19",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-24T08:33:02.891Z",
-        "planned": "2026-05-24",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-07T08:18:38.660Z",
-        "planned": "2026-06-07",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-17T10:57:17.718Z",
-    "studentId": "s_1778402500926_7fxigp"
   },
   {
     "id": "a_1779016655790_78wtrl",
@@ -884,40 +680,6 @@
     "studentId": "s_1778849219765_v88lqq"
   },
   {
-    "id": "a_1779522836564_0qh9aq",
-    "noteId": "note_1779522825795_2ftojj",
-    "subject": "대수",
-    "noteName": "서연준_개념루트_등차수열과 등비수열(~678번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-23T12:48:09.299Z",
-        "planned": "2026-05-23",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-25T16:42:50.468Z",
-        "planned": "2026-05-25",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-30T13:52:06.788Z",
-        "planned": "2026-05-30",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-13T14:14:19.637Z",
-        "planned": "2026-06-13",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-23T07:53:56.564Z",
-    "studentId": "s_1778397156600_clkd2u"
-  },
-  {
     "id": "a_1779527476621_8ztsaj",
     "noteId": "note_1779527447593_frfccp",
     "subject": "대수",
@@ -1018,40 +780,6 @@
     ],
     "createdAt": "2026-05-24T08:26:50.724Z",
     "studentId": "s_1778325875686_1uoe4b"
-  },
-  {
-    "id": "a_1779614518153_8fgga4",
-    "noteId": "note_1779614503376_tk3naz",
-    "subject": "대수",
-    "noteName": "정찬민_개념루트_사인법칙과 코사인법칙( ~591번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-24T09:25:22.898Z",
-        "planned": "2026-05-24",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-26T16:01:16.446Z",
-        "planned": "2026-05-26",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-31T08:14:50.839Z",
-        "planned": "2026-05-31",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-14T07:06:20.837Z",
-        "planned": "2026-06-14",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-24T09:21:58.153Z",
-    "studentId": "s_1778402500926_7fxigp"
   },
   {
     "id": "a_1779620251071_skubw4",
@@ -2031,38 +1759,6 @@
     "studentId": "s_1777547047005_uo92w5"
   },
   {
-    "id": "a_1781695122444_x7tt07",
-    "noteId": "note_1781695112829_gfjptp",
-    "subject": "대수",
-    "noteName": "정시우_자이스토리_H.등차수열과 등비수열( ~72)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-06-17T14:25:23.848Z",
-        "planned": "2026-06-17",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-06-19T22:39:19.409Z",
-        "missed": false,
-        "planned": "2026-06-19",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-06-24T13:23:44.444Z",
-        "missed": false,
-        "planned": "2026-06-24",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-06-17T11:18:42.444Z",
-    "studentId": "s_1780825523674_8dwstz"
-  },
-  {
     "id": "a_1781798454400_ppm1hv",
     "noteId": "note_1781798360831_vlbbu3",
     "subject": "대수",
@@ -2395,110 +2091,6 @@
     "studentId": "s_1777546978791_hsee5a"
   },
   {
-    "id": "a_1782403414744_gfs5ie",
-    "noteId": "note_1782403408667_4vip7z",
-    "subject": "대수",
-    "noteName": "이현승_개념루트_전체",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-06-25T17:20:06.258Z",
-        "missed": false,
-        "planned": "2026-06-26",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-06-28T07:44:17.642Z",
-        "missed": false,
-        "planned": "2026-06-28",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-06-25T16:03:34.744Z",
-    "studentId": "s_1778638262495_alq1jg"
-  },
-  {
-    "id": "a_1782403702902_w22008",
-    "noteId": "note_1782403695731_qa4ra6",
-    "subject": "대수",
-    "noteName": "이현승_자이스토리_수열의 합( ~I161번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-06-25T17:20:07.181Z",
-        "missed": false,
-        "planned": "2026-06-26",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-06-28T07:44:18.600Z",
-        "missed": false,
-        "planned": "2026-06-28",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-06-25T16:08:22.902Z",
-    "studentId": "s_1778638262495_alq1jg"
-  },
-  {
-    "id": "a_1782404211051_e7t41g",
-    "noteId": "note_1782404201257_4yv8vs",
-    "subject": "대수",
-    "noteName": "정찬민_자이스토리_수열의 합( ~I148번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-06-25T17:20:08.074Z",
-        "missed": false,
-        "planned": "2026-06-26",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-06-28T07:44:19.359Z",
-        "missed": false,
-        "planned": "2026-06-28",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-06-25T16:16:51.051Z",
-    "studentId": "s_1778402500926_7fxigp"
-  },
-  {
-    "id": "a_1782406005680_55wn8m",
-    "noteId": "note_1782405999488_joi1t2",
-    "subject": "대수",
-    "noteName": "정찬민_개념루트_전체",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-06-25T17:20:09.006Z",
-        "missed": false,
-        "planned": "2026-06-26",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-06-28T07:44:25.151Z",
-        "missed": false,
-        "planned": "2026-06-28",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-06-25T16:46:45.680Z",
-    "studentId": "s_1778402500926_7fxigp"
-  },
-  {
     "id": "task_1782787120020_658o2v",
     "type": "task",
     "title": "테스트",
@@ -2593,46 +2185,6 @@
     "dueDate": "2026-07-23",
     "studentId": "s_1777546951753_p3pskl",
     "assignedAt": "2026-07-23T08:08:19.894Z"
-  },
-  {
-    "id": "a_1784869417425_mbvf7e",
-    "noteId": "note_1784869406835_64qviu",
-    "subject": "미적분Ⅰ",
-    "noteName": "정찬민_개념루트_함수의 극한(~54번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-07-25T08:18:12.579Z",
-        "missed": false,
-        "planned": "2026-07-24",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-07-27T01:08:00.370Z",
-        "missed": false,
-        "planned": "2026-07-26",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-07-31T07:26:40.759Z",
-        "missed": false,
-        "planned": "2026-07-31",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-08-27T00:47:53.217Z",
-        "planned": "2026-08-14",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-07-24T05:03:37.425Z",
-    "studentId": "s_1778402500926_7fxigp"
   },
   {
     "id": "task_1784983604781_s6alsw",
@@ -3127,48 +2679,6 @@
     ],
     "createdAt": "2026-08-26T06:34:58.114Z",
     "studentId": "s_1777538277049_9le2r7"
-  },
-  {
-    "id": "a_1787995232779_c1207r",
-    "noteId": "note_1787995219847_f4svia",
-    "subject": "미적분Ⅰ",
-    "noteName": "이현승_자이스토리(~D72)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-08-29T14:30:03.554Z",
-        "missed": false,
-        "planned": "2026-08-29",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-08-31T13:20:29.849Z",
-        "missed": false,
-        "planned": "2026-08-31",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-06T00:30:43.582Z",
-        "missed": false,
-        "planned": "2026-09-05",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-09-19T08:00:36.858Z",
-        "missed": false,
-        "planned": "2026-09-19",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-08-29T09:20:32.779Z",
-    "studentId": "s_1778638262495_alq1jg"
   },
   {
     "id": "a_1787995303095_1ilaio",
@@ -4618,48 +4128,6 @@
     ],
     "createdAt": "2026-11-11T13:54:52.029Z",
     "studentId": "s_1777538277049_9le2r7"
-  },
-  {
-    "id": "a_1794649621454_knot17",
-    "noteId": "note_1794649606687_p9xuiq",
-    "subject": "미적분Ⅰ",
-    "noteName": "이현승_자이스토리_F. 도함수의 활용(3)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-11-15T03:03:44.771Z",
-        "missed": false,
-        "planned": "2026-11-14",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-11-17T08:25:28.580Z",
-        "missed": false,
-        "planned": "2026-11-16",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-11-21T14:25:43.102Z",
-        "missed": false,
-        "planned": "2026-11-21",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-12-06T07:44:44.578Z",
-        "missed": false,
-        "planned": "2026-12-05",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-11-14T09:47:01.454Z",
-    "studentId": "s_1778638262495_alq1jg"
   },
   {
     "id": "a_1794664630382_h5w8kp",

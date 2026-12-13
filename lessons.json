@@ -1361,11 +1361,15 @@
       {
         "studentId": "s_1780633652940_9hqjzx",
         "note": "다음 주 화, 목 중에 추가 보강"
+      },
+      {
+        "studentId": "s_1780314459772_frngyj",
+        "note": "아프다고 해서 오늘은 1시간만 하고, 월요일에 좀 더 하기로 함."
       }
     ],
     "important": false,
     "taskBatchId": null,
     "createdAt": "2026-12-13T05:10:09.235Z",
-    "updatedAt": "2026-12-13T05:12:25.002Z"
+    "updatedAt": "2026-12-13T05:38:03.293Z"
   }
 ]

@@ -1340,5 +1340,16 @@
     "taskBatchId": null,
     "createdAt": "2026-12-13T04:54:59.161Z",
     "updatedAt": "2026-12-13T04:54:59.161Z"
+  },
+  {
+    "id": "lesson_1797137745410_ymcylm",
+    "classId": "cls_1796569386701_jegg7i",
+    "date": "2026-12-13",
+    "content": "학교 프린트 및 교과서 마무리\n취약 유형(내각, 외각의 이등분선 정리) 관련 문제 복습",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-13T04:55:45.410Z",
+    "updatedAt": "2026-12-13T04:55:45.410Z"
   }
 ]

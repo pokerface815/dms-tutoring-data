@@ -252,42 +252,6 @@
     "showCompletionRate": true
   },
   {
-    "id": "s_1778849219765_v88lqq",
-    "days": [
-      "월",
-      "화",
-      "수",
-      "목",
-      "금",
-      "토",
-      "일"
-    ],
-    "memo": "",
-    "name": "지유진",
-    "class": "토,일 4시",
-    "grade": "고2",
-    "school": "문정여고",
-    "classes": [
-      "cls_1780310061018_vay6zf"
-    ],
-    "pageCode": "w3k9fvx6w5vd",
-    "parentPhone": "",
-    "classHistory": [
-      {
-        "to": null,
-        "from": "",
-        "classId": "cls_1780310061018_vay6zf"
-      }
-    ],
-    "notifyParent": false,
-    "showMakeNote": true,
-    "studentPhone": "010-3621-4079",
-    "notifyStudent": true,
-    "showNoteStages": true,
-    "showTestResults": true,
-    "showCompletionRate": true
-  },
-  {
     "id": "s_1778908285779_1cmzde",
     "days": [
       "월",
@@ -576,41 +540,6 @@
     "notifyParent": false,
     "showMakeNote": true,
     "studentPhone": "010-6660-1487",
-    "notifyStudent": true,
-    "showNoteStages": true,
-    "showTestResults": true,
-    "showCompletionRate": true
-  },
-  {
-    "id": "s_1784437736068_jgkmca",
-    "days": [
-      "월",
-      "화",
-      "수",
-      "목",
-      "금",
-      "토",
-      "일"
-    ],
-    "memo": "",
-    "name": "조해인",
-    "grade": "고2",
-    "school": "경신여고",
-    "classes": [
-      "cls_1780310019938_5xpe6o"
-    ],
-    "pageCode": "75pk3hetr7qn",
-    "parentPhone": "010-9430-9107",
-    "classHistory": [
-      {
-        "to": null,
-        "from": "2026-07-19",
-        "classId": "cls_1780310019938_5xpe6o"
-      }
-    ],
-    "notifyParent": false,
-    "showMakeNote": true,
-    "studentPhone": "010-4652-9734",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,

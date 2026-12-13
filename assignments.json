@@ -170,40 +170,6 @@
     "studentId": "s_1777547047005_uo92w5"
   },
   {
-    "id": "a_1778849252765_2tk887",
-    "noteId": "note_1778848237871_3wph7e",
-    "subject": "대수",
-    "noteName": "지유진_올림포스 유형편_사인법칙과 코사인법칙",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-17T08:09:12.352Z",
-        "planned": "2026-05-16",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-18T12:46:25.157Z",
-        "planned": "2026-05-18",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-23T12:48:03.118Z",
-        "planned": "2026-05-23",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-06T12:01:32.754Z",
-        "planned": "2026-06-06",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-15T12:47:32.765Z",
-    "studentId": "s_1778849219765_v88lqq"
-  },
-  {
     "id": "a_1778908306804_awswgq",
     "noteId": "note_1778908233915_7aroa4",
     "subject": "대수",
@@ -644,40 +610,6 @@
     ],
     "createdAt": "2026-05-20T17:01:08.841Z",
     "studentId": "s_1778325875686_1uoe4b"
-  },
-  {
-    "id": "a_1779519466437_4zcqh7",
-    "noteId": "note_1779519455027_vno8s4",
-    "subject": "대수",
-    "noteName": "지유진_올림포스 유형편_등차수열과 등비수열",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-05-23T12:48:08.823Z",
-        "planned": "2026-05-23",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-05-25T16:42:49.788Z",
-        "planned": "2026-05-25",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-05-30T13:52:32.810Z",
-        "planned": "2026-05-30",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-13T14:14:18.788Z",
-        "planned": "2026-06-13",
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-05-23T06:57:46.437Z",
-    "studentId": "s_1778849219765_v88lqq"
   },
   {
     "id": "a_1779527476621_8ztsaj",
@@ -1189,42 +1121,6 @@
     ],
     "createdAt": "2026-06-05T15:40:00.953Z",
     "studentId": "s_1778325875686_1uoe4b"
-  },
-  {
-    "id": "a_1780674822191_a4avvt",
-    "noteId": "note_1780674813630_d51mxe",
-    "subject": "대수",
-    "noteName": "지유진_올림포스 유형편_수열의 합과 수학적 귀납법( ~끝)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-06-06T12:01:55.435Z",
-        "planned": "2026-06-06",
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-06-08T08:53:00.895Z",
-        "planned": "2026-06-08",
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-06-13T14:14:23.219Z",
-        "planned": "2026-06-13",
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-06-27T08:58:55.135Z",
-        "missed": false,
-        "planned": "2026-06-27",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-06-05T15:53:42.191Z",
-    "studentId": "s_1778849219765_v88lqq"
   },
   {
     "id": "a_1780732118879_lx4ea0",
@@ -2723,48 +2619,6 @@
     "studentId": "s_1777546978791_hsee5a"
   },
   {
-    "id": "a_1788188372881_q392at",
-    "noteId": "note_1788188352778_dokr1t",
-    "subject": "미적분Ⅰ",
-    "noteName": "지유진_올림포스 유형편_01.함수의 극한, 02.함수의 연속",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-05T08:15:48.628Z",
-        "missed": false,
-        "planned": "2026-09-05",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-07T21:15:39.196Z",
-        "missed": false,
-        "planned": "2026-09-07",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-12T17:45:32.268Z",
-        "missed": false,
-        "planned": "2026-09-12",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-09-26T07:12:43.758Z",
-        "missed": false,
-        "planned": "2026-09-26",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-08-31T14:59:32.881Z",
-    "studentId": "s_1778849219765_v88lqq"
-  },
-  {
     "id": "a_1788361818007_5y56d7",
     "noteId": "note_1788361808948_n2nyfz",
     "subject": "미적분Ⅰ",
@@ -2889,48 +2743,6 @@
     ],
     "createdAt": "2026-09-05T08:15:04.863Z",
     "studentId": "s_1778325875686_1uoe4b"
-  },
-  {
-    "id": "a_1788621639977_kp85nh",
-    "noteId": "note_1788621628691_tfian0",
-    "subject": "미적분Ⅰ",
-    "noteName": "지유진_올림포스 유형편_03.미분계수와 도함수",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-06T00:30:52.539Z",
-        "missed": false,
-        "planned": "2026-09-06",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-08T15:16:31.600Z",
-        "missed": false,
-        "planned": "2026-09-08",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-13T08:31:46.262Z",
-        "missed": false,
-        "planned": "2026-09-13",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-09-28T08:49:07.034Z",
-        "missed": false,
-        "planned": "2026-09-27",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-05T15:20:39.977Z",
-    "studentId": "s_1778849219765_v88lqq"
   },
   {
     "id": "a_1788784391213_mdra34",
@@ -3085,40 +2897,6 @@
     "studentId": "s_1777546978791_hsee5a"
   },
   {
-    "id": "a_1789199343191_m43ppu",
-    "noteId": "note_1789199295309_m7nsyl",
-    "subject": "미적분Ⅰ",
-    "noteName": "지유진_교과서 미래엔",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-12T17:45:36.261Z",
-        "missed": false,
-        "planned": "2026-09-12",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-14T13:02:37.782Z",
-        "missed": false,
-        "planned": "2026-09-14",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-19T08:00:39.694Z",
-        "missed": false,
-        "planned": "2026-09-19",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-12T07:49:03.191Z",
-    "studentId": "s_1778849219765_v88lqq"
-  },
-  {
     "id": "a_1789278666390_ejls4e",
     "noteId": "note_1789278656423_8kzwkl",
     "subject": "미적분Ⅰ",
@@ -3159,48 +2937,6 @@
     ],
     "createdAt": "2026-09-13T05:51:06.390Z",
     "studentId": "s_1783145087770_b6wsph"
-  },
-  {
-    "id": "a_1789282219809_yhgv09",
-    "noteId": "note_1789282201933_61r0q9",
-    "subject": "미적분Ⅰ",
-    "noteName": "조해인_마더텅_함수의 연속(~57쪽 64번)",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-09-13T08:31:51.060Z",
-        "missed": false,
-        "planned": "2026-09-13",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-09-15T17:19:10.187Z",
-        "missed": false,
-        "planned": "2026-09-15",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-09-20T09:54:27.188Z",
-        "missed": false,
-        "planned": "2026-09-20",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-10-04T16:27:41.946Z",
-        "missed": false,
-        "planned": "2026-10-04",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-09-13T06:50:19.809Z",
-    "studentId": "s_1784437736068_jgkmca"
   },
   {
     "id": "a_1789288422558_3277iq",
@@ -3612,48 +3348,6 @@
     "templateId": "tpl_mv9jvcebah40"
   },
   {
-    "id": "a_1792678158548_2s96sk",
-    "noteId": "note_1792678139872_jfg0gq",
-    "subject": "미적분Ⅰ",
-    "noteName": "지유진_올림포스 유형편_도함수의 활용",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-10-22T15:40:46.184Z",
-        "missed": false,
-        "planned": "2026-10-22",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-10-26T11:47:01.971Z",
-        "missed": false,
-        "planned": "2026-10-24",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-10-29T12:26:03.286Z",
-        "missed": false,
-        "planned": "2026-10-29",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-11-12T08:22:20.255Z",
-        "missed": false,
-        "planned": "2026-11-12",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-10-22T14:09:18.548Z",
-    "studentId": "s_1778849219765_v88lqq"
-  },
-  {
     "id": "task_1792744981527_ls8oy1",
     "type": "task",
     "title": "주간테스트 오답문항 풀어서 올리기",
@@ -3704,48 +3398,6 @@
     ],
     "createdAt": "2026-10-23T10:45:53.362Z",
     "studentId": "s_1790074374851_96xx1y"
-  },
-  {
-    "id": "a_1792758731411_jdc68i",
-    "noteId": "note_1792758721293_843z3x",
-    "subject": "미적분Ⅰ",
-    "noteName": "지유진_올림포스 유형편_부정적분과 정적분",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-10-26T11:47:08.159Z",
-        "missed": false,
-        "planned": "2026-10-23",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-10-26T11:47:10.289Z",
-        "missed": false,
-        "planned": "2026-10-25",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-10-31T00:42:36.676Z",
-        "missed": false,
-        "planned": "2026-10-30",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-11-14T05:01:59.615Z",
-        "missed": false,
-        "planned": "2026-11-13",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-10-23T12:32:11.411Z",
-    "studentId": "s_1778849219765_v88lqq"
   },
   {
     "id": "a_1793703830138_76r66c",
@@ -3872,48 +3524,6 @@
     ],
     "createdAt": "2026-11-04T15:18:24.726Z",
     "studentId": "s_1777547047005_uo92w5"
-  },
-  {
-    "id": "a_1793892773242_9vihjc",
-    "noteId": "note_1793892753770_2mvj6o",
-    "subject": "미적분Ⅰ",
-    "noteName": "지유진_올림포스 유형편_정적분의 활용",
-    "schedule": [
-      {
-        "stage": 1,
-        "doneAt": "2026-11-06T11:08:50.733Z",
-        "missed": false,
-        "planned": "2026-11-06",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 2,
-        "doneAt": "2026-11-08T16:09:05.633Z",
-        "missed": false,
-        "planned": "2026-11-08",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 3,
-        "doneAt": "2026-11-14T05:02:00.164Z",
-        "missed": false,
-        "planned": "2026-11-13",
-        "missedAt": null,
-        "actualDone": true
-      },
-      {
-        "stage": 4,
-        "doneAt": "2026-11-27T17:26:33.320Z",
-        "missed": false,
-        "planned": "2026-11-27",
-        "missedAt": null,
-        "actualDone": true
-      }
-    ],
-    "createdAt": "2026-11-05T15:32:53.242Z",
-    "studentId": "s_1778849219765_v88lqq"
   },
   {
     "id": "a_1794106477856_k97wue",
@@ -4642,17 +4252,6 @@
     "batchId": "t_mx7vxq6f",
     "dueDate": "2026-12-05",
     "studentId": "s_1783505825104_ci241f",
-    "assignedAt": "2026-12-03T18:25:32.103Z",
-    "fromLesson": "lesson_1796322332103_4bjbxd"
-  },
-  {
-    "id": "task_1796322332103_ul1z5h",
-    "type": "task",
-    "title": "연습문제 풀이",
-    "repeat": null,
-    "batchId": "t_mx7vxq6f",
-    "dueDate": "2026-12-05",
-    "studentId": "s_1784437736068_jgkmca",
     "assignedAt": "2026-12-03T18:25:32.103Z",
     "fromLesson": "lesson_1796322332103_4bjbxd"
   },

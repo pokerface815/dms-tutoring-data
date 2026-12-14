@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T10:11:05.809Z",
-  "studentCount": 25,
+  "generatedAt": "2026-12-14T11:09:59.214Z",
+  "studentCount": 19,
   "rankings": [
     {
       "id": "s_1777538277049_9le2r7",
@@ -70,56 +70,12 @@
       "publicNickname": false
     },
     {
-      "id": "s_1778397156600_clkd2u",
-      "name": "서연준",
-      "totalSec": 0,
-      "weekSec": 0,
-      "monthSec": 0,
-      "recent3mSec": 0,
-      "streak": 0,
-      "nickname": "",
-      "publicNickname": false
-    },
-    {
-      "id": "s_1778402500926_7fxigp",
-      "name": "정찬민",
-      "totalSec": 14222,
-      "weekSec": 0,
-      "monthSec": 0,
-      "recent3mSec": 7221,
-      "streak": 0,
-      "nickname": "",
-      "publicNickname": false
-    },
-    {
       "id": "s_1778404886523_0ag055",
       "name": "박다인",
       "totalSec": 23186,
       "weekSec": 0,
       "monthSec": 0,
       "recent3mSec": 0,
-      "streak": 0,
-      "nickname": "",
-      "publicNickname": false
-    },
-    {
-      "id": "s_1778638262495_alq1jg",
-      "name": "이현승",
-      "totalSec": 0,
-      "weekSec": 0,
-      "monthSec": 0,
-      "recent3mSec": 0,
-      "streak": 0,
-      "nickname": "",
-      "publicNickname": false
-    },
-    {
-      "id": "s_1778849219765_v88lqq",
-      "name": "지유진",
-      "totalSec": 459,
-      "weekSec": 0,
-      "monthSec": 0,
-      "recent3mSec": 459,
       "streak": 0,
       "nickname": "",
       "publicNickname": false
@@ -191,28 +147,6 @@
       "publicNickname": false
     },
     {
-      "id": "s_1780825523674_8dwstz",
-      "name": "정시우",
-      "totalSec": 0,
-      "weekSec": 0,
-      "monthSec": 0,
-      "recent3mSec": 0,
-      "streak": 0,
-      "nickname": "",
-      "publicNickname": false
-    },
-    {
-      "id": "s_1780825552050_3a3ma5",
-      "name": "노태원",
-      "totalSec": 0,
-      "weekSec": 0,
-      "monthSec": 0,
-      "recent3mSec": 0,
-      "streak": 0,
-      "nickname": "",
-      "publicNickname": false
-    },
-    {
       "id": "s_1783145087770_b6wsph",
       "name": "송린우",
       "totalSec": 0,
@@ -227,17 +161,6 @@
       "id": "s_1783505825104_ci241f",
       "name": "정찬영",
       "totalSec": 0,
-      "weekSec": 0,
-      "monthSec": 0,
-      "recent3mSec": 0,
-      "streak": 0,
-      "nickname": "",
-      "publicNickname": false
-    },
-    {
-      "id": "s_1784437736068_jgkmca",
-      "name": "조해인",
-      "totalSec": 28148,
       "weekSec": 0,
       "monthSec": 0,
       "recent3mSec": 0,
@@ -270,6 +193,17 @@
     {
       "id": "s_1796024689212_wvwzin",
       "name": "김연주",
+      "totalSec": 2992,
+      "weekSec": 2992,
+      "monthSec": 2992,
+      "recent3mSec": 2992,
+      "streak": 1,
+      "nickname": "",
+      "publicNickname": false
+    },
+    {
+      "id": "s_1780314459772_hl9biz",
+      "name": "이도겸",
       "totalSec": 0,
       "weekSec": 0,
       "monthSec": 0,

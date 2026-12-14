@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T10:10:57.671Z",
+  "generatedAt": "2026-12-14T11:09:51.167Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -726,8 +726,8 @@
     "total": 0,
     "done": 0,
     "percent": 0,
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-13"
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-20"
   },
   "teacherConfirms": {},
   "tasks": [],
@@ -840,6 +840,57 @@
       "reflection": "",
       "teacherEdited": true,
       "createdAt": "2026-10-17T05:13:19.537Z"
+    },
+    {
+      "id": "grade_mxltbo4h351",
+      "type": "naesin",
+      "year": 2026,
+      "semester": "2",
+      "subject": "기하",
+      "examKind": "기말",
+      "score": 100,
+      "grade": 1,
+      "rank": null,
+      "totalStudents": null,
+      "percent": null,
+      "reflection": "",
+      "teacherEdited": false,
+      "sourceSubmittedAt": "2026-12-13T12:19:50.949Z",
+      "createdAt": "2026-12-13T12:21:10.241Z"
+    },
+    {
+      "id": "grade_mxltbo4het2",
+      "type": "naesin",
+      "year": 2026,
+      "semester": "2",
+      "subject": "미적분1",
+      "examKind": "중간",
+      "score": 76.5,
+      "grade": 1,
+      "rank": null,
+      "totalStudents": null,
+      "percent": null,
+      "reflection": "",
+      "teacherEdited": false,
+      "sourceSubmittedAt": "2026-12-13T12:20:21.874Z",
+      "createdAt": "2026-12-13T12:21:10.241Z"
+    },
+    {
+      "id": "grade_mxltcb0ug66",
+      "type": "naesin",
+      "year": 2026,
+      "semester": "2",
+      "subject": "미적분1",
+      "examKind": "기말",
+      "score": 73,
+      "grade": 1,
+      "rank": null,
+      "totalStudents": null,
+      "percent": null,
+      "reflection": "",
+      "teacherEdited": false,
+      "sourceSubmittedAt": "2026-12-13T12:20:21.874Z",
+      "createdAt": "2026-12-13T12:21:39.918Z"
     }
   ]
 }

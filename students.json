@@ -654,7 +654,8 @@
     "grade": "중3",
     "school": "",
     "classes": [
-      "cls_1780311125071_i1638e"
+      "cls_1780311125071_i1638e",
+      "cls_1796534800258_7k5t3h"
     ],
     "pageCode": "sujrjyha99fe",
     "parentPhone": "010-8285-1560",
@@ -669,6 +670,11 @@
       {
         "classId": "cls_1780311125071_i1638e",
         "from": "",
+        "to": null
+      },
+      {
+        "classId": "cls_1796534800258_7k5t3h",
+        "from": "2026-12-14",
         "to": null
       }
     ]

@@ -1382,5 +1382,16 @@
     "taskBatchId": "t_mxn6axw1",
     "createdAt": "2026-12-14T11:12:17.425Z",
     "updatedAt": "2026-12-14T11:12:17.425Z"
+  },
+  {
+    "id": "lesson_1797246836736_wmgii3",
+    "classId": "cls_1780309370989_i1lo00",
+    "date": "2026-12-14",
+    "content": "이차방정식과 이차함수",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": "t_mxn6d2io",
+    "createdAt": "2026-12-14T11:13:56.736Z",
+    "updatedAt": "2026-12-14T11:13:56.736Z"
   }
 ]

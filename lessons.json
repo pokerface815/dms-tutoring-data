@@ -1393,5 +1393,16 @@
     "taskBatchId": "t_mxn6d2io",
     "createdAt": "2026-12-14T11:13:56.736Z",
     "updatedAt": "2026-12-14T11:13:56.736Z"
+  },
+  {
+    "id": "lesson_1797246946270_xkopt7",
+    "classId": "cls_1796569327103_swibug",
+    "date": "2026-12-14",
+    "content": "도형의 방정식 유형편 질문 및 마무리\n집합 영상으로 보고 온 부분 추가 설명",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": "t_mxn6ff1a",
+    "createdAt": "2026-12-14T11:15:46.270Z",
+    "updatedAt": "2026-12-14T11:15:46.270Z"
   }
 ]

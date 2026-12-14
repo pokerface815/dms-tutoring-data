@@ -18,7 +18,7 @@
     "slot": 10,
     "order": 6,
     "createdAt": "2026-06-01T10:22:50.989Z",
-    "lessonSlot": 10,
+    "lessonSlot": 2,
     "showInParent": true
   },
   {
@@ -168,7 +168,7 @@
     "slot": 9,
     "order": 20,
     "createdAt": "2026-09-22T10:52:37.169Z",
-    "lessonSlot": 9,
+    "lessonSlot": 11,
     "showInParent": true
   },
   {
@@ -198,7 +198,7 @@
     "slot": 11,
     "order": 23,
     "createdAt": "2026-12-06T15:03:06.701Z",
-    "lessonSlot": 11,
+    "lessonSlot": 5,
     "showInParent": true
   }
 ]

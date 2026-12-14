@@ -4406,5 +4406,16 @@
     "batchId": "t_mxn6axw1",
     "repeat": null,
     "fromLesson": "lesson_1797246737425_aqnnbg"
+  },
+  {
+    "id": "task_1797246836736_wmbzgw",
+    "type": "task",
+    "studentId": "s_1779948611035_qbdt5h",
+    "title": "6단원 이차방정식과 이차함수 마무리",
+    "dueDate": "2026-12-16",
+    "assignedAt": "2026-12-14T11:13:56.736Z",
+    "batchId": "t_mxn6d2io",
+    "repeat": null,
+    "fromLesson": "lesson_1797246836736_wmgii3"
   }
 ]

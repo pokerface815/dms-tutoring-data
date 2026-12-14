@@ -1371,5 +1371,16 @@
         "studentId": "s_1780314459772_frngyj"
       }
     ]
+  },
+  {
+    "id": "lesson_1797246737425_aqnnbg",
+    "classId": "cls_1796534800258_7k5t3h",
+    "date": "2026-12-14",
+    "content": "i의 거듭제곱, 음수 제곱근의 성질",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": "t_mxn6axw1",
+    "createdAt": "2026-12-14T11:12:17.425Z",
+    "updatedAt": "2026-12-14T11:12:17.425Z"
   }
 ]

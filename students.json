@@ -641,5 +641,29 @@
     "showNoteStages": true,
     "showTestResults": true,
     "showCompletionRate": true
+  },
+  {
+    "id": "s_1780314459772_hl9biz",
+    "days": [
+      "월",
+      "수",
+      "금"
+    ],
+    "memo": "",
+    "name": "이도겸",
+    "grade": "중3",
+    "school": "",
+    "classes": [
+      "cls_1780311125071_i1638e"
+    ],
+    "pageCode": "sujrjyha99fe",
+    "parentPhone": "",
+    "notifyParent": false,
+    "showMakeNote": true,
+    "studentPhone": "",
+    "notifyStudent": false,
+    "showNoteStages": true,
+    "showTestResults": true,
+    "showCompletionRate": true
   }
 ]

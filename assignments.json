@@ -4417,5 +4417,16 @@
     "batchId": "t_mxn6d2io",
     "repeat": null,
     "fromLesson": "lesson_1797246836736_wmgii3"
+  },
+  {
+    "id": "task_1797246946270_3a0f7x",
+    "type": "task",
+    "studentId": "s_1796024689212_wvwzin",
+    "title": "유형편 집합 42~45쪽 풀기",
+    "dueDate": "2026-12-16",
+    "assignedAt": "2026-12-14T11:15:46.270Z",
+    "batchId": "t_mxn6ff1a",
+    "repeat": null,
+    "fromLesson": "lesson_1797246946270_xkopt7"
   }
 ]

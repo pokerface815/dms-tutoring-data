@@ -4351,5 +4351,27 @@
     "studentId": "s_1796024689212_wvwzin",
     "assignedAt": "2026-12-11T10:54:39.863Z",
     "fromLesson": "lesson_1796983874974_wvvhk4"
+  },
+  {
+    "id": "task_1780314584317_0z59rx",
+    "type": "task",
+    "title": "프린트 101쪽까지 마무리 해오기",
+    "repeat": null,
+    "batchId": "t_mpv5c4xp",
+    "dueDate": "2026-06-05",
+    "studentId": "s_1780314459772_hl9biz",
+    "assignedAt": "2026-06-01T11:49:44.317Z",
+    "fromLesson": "lesson_1780314584317_0av73m"
+  },
+  {
+    "id": "task_1780907008277_ashqeo",
+    "type": "task",
+    "title": "교과서 변형문제 남은 부분 풀이 및 오답에 대한 쌍둥이 문제 풀이",
+    "repeat": null,
+    "batchId": "t_mq4y1u6t",
+    "dueDate": "2026-06-10",
+    "studentId": "s_1780314459772_hl9biz",
+    "assignedAt": "2026-06-08T08:23:28.277Z",
+    "fromLesson": "lesson_1780907008277_7dgplb"
   }
 ]

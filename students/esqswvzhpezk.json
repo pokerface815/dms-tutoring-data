@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T10:54:49.447Z",
+  "generatedAt": "2026-12-14T11:09:42.736Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -21,24 +21,61 @@
     "class": "",
     "showMakeNote": true
   },
-  "syncedEffortLogs": null,
+  "syncedEffortLogs": [
+    {
+      "id": "effort_mxm0g7iy6cf",
+      "method": "강의 시청",
+      "content": "12시 30분 수업 - 공통수학2 (26년 7월 ~ ) — 97~106쪽 직선에 대한 대칭이동, 집합의 뜻과 표현",
+      "seconds": 803,
+      "subject": "공통수학2",
+      "createdAt": "2026-12-13T15:40:39.322Z",
+      "startedAt": 1797176361147,
+      "reflection": "",
+      "autoRecorded": true
+    },
+    {
+      "id": "effort_mxm11gfcbab",
+      "method": "강의 시청",
+      "content": "12시 30분 수업 - 공통수학2 (26년 7월 ~ ) — 107~114쪽 유한집합의 원소의 개수, 집합 사이의 포함관계, 부분집합의 개수",
+      "seconds": 2189,
+      "subject": "공통수학2",
+      "createdAt": "2026-12-13T15:57:10.632Z",
+      "startedAt": 1797177293638,
+      "reflection": "",
+      "autoRecorded": true
+    }
+  ],
   "syncedEffortDeletedIds": null,
   "syncedLectureWatch": {
     "videos": {
+      "UAwWqGoqdYs": {
+        "lectureId": "lec_mrg7ztilap8",
+        "videoTitle": "107~114쪽 유한집합의 원소의 개수, 집합 사이의 포함관계, 부분집합의 개수",
+        "watchedSec": 2189,
+        "durationSec": 4266,
+        "lastPosition": 1,
+        "lectureTitle": "12시 30분 수업 - 공통수학2 (26년 7월 ~ )",
+        "sessionCount": 1,
+        "lastWatchedAt": "2026-12-13T16:31:23.135Z"
+      },
       "X9rTcY67qnM": {
         "lectureId": "lec_mrg7ztilap8",
         "videoTitle": "97~106쪽 직선에 대한 대칭이동, 집합의 뜻과 표현",
-        "watchedSec": 6,
+        "watchedSec": 809,
         "durationSec": 4179,
-        "lastPosition": 2882,
+        "lastPosition": 1,
         "lectureTitle": "12시 30분 수업 - 공통수학2 (26년 7월 ~ )",
-        "sessionCount": 3,
-        "lastWatchedAt": "2026-12-11T10:53:05.933Z"
+        "sessionCount": 4,
+        "lastWatchedAt": "2026-12-13T15:53:29.648Z"
       }
     },
     "daily": {
       "2026-12-11": {
         "X9rTcY67qnM": 6
+      },
+      "2026-12-14": {
+        "UAwWqGoqdYs": 2189,
+        "X9rTcY67qnM": 803
       }
     }
   },
@@ -51,8 +88,8 @@
     "total": 0,
     "done": 0,
     "percent": 0,
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-13"
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-20"
   },
   "teacherConfirms": {
     "task_1796644531880_i18l0c__1": {
@@ -64,6 +101,10 @@
       "commentAt": "2026-12-11T08:53:06.216Z",
       "confirmed": true,
       "confirmedAt": "2026-12-11T08:53:06.217Z"
+    },
+    "task_1796986479863_e6a675__1": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-14T11:09:36.709Z"
     }
   },
   "tasks": [

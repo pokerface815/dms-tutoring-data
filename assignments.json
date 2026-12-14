@@ -4373,5 +4373,38 @@
     "studentId": "s_1780314459772_hl9biz",
     "assignedAt": "2026-06-08T08:23:28.277Z",
     "fromLesson": "lesson_1780907008277_7dgplb"
+  },
+  {
+    "id": "task_1797246737425_pv3quv",
+    "type": "task",
+    "studentId": "s_1780314459772_frngyj",
+    "title": "113쪽까지 풀어 오기(채점+오답)",
+    "dueDate": "2026-12-16",
+    "assignedAt": "2026-12-14T11:12:17.425Z",
+    "batchId": "t_mxn6axw1",
+    "repeat": null,
+    "fromLesson": "lesson_1797246737425_aqnnbg"
+  },
+  {
+    "id": "task_1797246737425_7cktup",
+    "type": "task",
+    "studentId": "s_1780633652940_9hqjzx",
+    "title": "113쪽까지 풀어 오기(채점+오답)",
+    "dueDate": "2026-12-16",
+    "assignedAt": "2026-12-14T11:12:17.425Z",
+    "batchId": "t_mxn6axw1",
+    "repeat": null,
+    "fromLesson": "lesson_1797246737425_aqnnbg"
+  },
+  {
+    "id": "task_1797246737425_tnufqg",
+    "type": "task",
+    "studentId": "s_1780314459772_hl9biz",
+    "title": "113쪽까지 풀어 오기(채점+오답)",
+    "dueDate": "2026-12-16",
+    "assignedAt": "2026-12-14T11:12:17.425Z",
+    "batchId": "t_mxn6axw1",
+    "repeat": null,
+    "fromLesson": "lesson_1797246737425_aqnnbg"
   }
 ]

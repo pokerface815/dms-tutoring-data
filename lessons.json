@@ -1404,5 +1404,16 @@
     "taskBatchId": "t_mxn6ff1a",
     "createdAt": "2026-12-14T11:15:46.270Z",
     "updatedAt": "2026-12-14T11:15:46.270Z"
+  },
+  {
+    "id": "lesson_1797328735465_jprmj9",
+    "classId": "cls_1796569386701_jegg7i",
+    "date": "2026-12-15",
+    "content": "기말고사 대비 마무리",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-15T09:58:55.465Z",
+    "updatedAt": "2026-12-15T09:58:55.465Z"
   }
 ]

@@ -1359,16 +1359,16 @@
     "content": "9일 수업에 대한 결석 보충\n진도부분까지 복습 프린트 마무리",
     "createdAt": "2026-12-13T05:10:09.235Z",
     "important": false,
-    "updatedAt": "2026-12-13T05:38:03.293Z",
+    "updatedAt": "2026-12-15T07:01:26.713Z",
     "taskBatchId": null,
     "studentNotes": [
       {
-        "note": "다음 주 화, 목 중에 추가 보강",
-        "studentId": "s_1780633652940_9hqjzx"
+        "studentId": "s_1780633652940_9hqjzx",
+        "note": "다음 주 화, 목 중에 추가 보강"
       },
       {
-        "note": "아프다고 해서 오늘은 1시간만 하고, 월요일에 좀 더 하기로 함.",
-        "studentId": "s_1780314459772_frngyj"
+        "studentId": "s_1780314459772_frngyj",
+        "note": "아프다고 해서 오늘은 1시간만 하고, 월요일에 좀 더 하기로 함."
       }
     ]
   },

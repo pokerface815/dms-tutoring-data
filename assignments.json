@@ -4428,5 +4428,16 @@
     "batchId": "t_mxn6ff1a",
     "repeat": null,
     "fromLesson": "lesson_1797246946270_xkopt7"
+  },
+  {
+    "id": "task_1797419054825_nj9bzr",
+    "type": "task",
+    "studentId": "s_1796024689212_wvwzin",
+    "title": "유형편 46~48쪽 풀기 + 강의 영상 \"집합의 연산법칙\" 듣고 개념편 풀기",
+    "dueDate": "2026-12-18",
+    "assignedAt": "2026-12-16T11:04:14.825Z",
+    "batchId": "t_mxq0wauh",
+    "repeat": null,
+    "fromLesson": "lesson_1797419054825_2fsp1e"
   }
 ]

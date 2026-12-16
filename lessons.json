@@ -1426,5 +1426,16 @@
     "taskBatchId": null,
     "createdAt": "2026-12-16T09:27:51.472Z",
     "updatedAt": "2026-12-16T09:27:51.472Z"
+  },
+  {
+    "id": "lesson_1797419054825_2fsp1e",
+    "classId": "cls_1796569327103_swibug",
+    "date": "2026-12-16",
+    "content": "집합의 연산",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": "t_mxq0wauh",
+    "createdAt": "2026-12-16T11:04:14.825Z",
+    "updatedAt": "2026-12-16T11:04:14.825Z"
   }
 ]

@@ -4439,5 +4439,38 @@
     "batchId": "t_mxq0wauh",
     "repeat": null,
     "fromLesson": "lesson_1797419054825_2fsp1e"
+  },
+  {
+    "id": "task_1797497423525_ijby84",
+    "type": "task",
+    "studentId": "s_1780314459772_frngyj",
+    "title": "연습문제 마무리 해서 오기",
+    "dueDate": "2026-12-18",
+    "assignedAt": "2026-12-17T08:50:23.525Z",
+    "batchId": "t_mxrbk0it",
+    "repeat": null,
+    "fromLesson": "lesson_1797413271472_buo5hu"
+  },
+  {
+    "id": "task_1797497423525_kfhw12",
+    "type": "task",
+    "studentId": "s_1780633652940_9hqjzx",
+    "title": "연습문제 마무리 해서 오기",
+    "dueDate": "2026-12-18",
+    "assignedAt": "2026-12-17T08:50:23.525Z",
+    "batchId": "t_mxrbk0it",
+    "repeat": null,
+    "fromLesson": "lesson_1797413271472_buo5hu"
+  },
+  {
+    "id": "task_1797497423525_2rjhxx",
+    "type": "task",
+    "studentId": "s_1780314459772_hl9biz",
+    "title": "연습문제 마무리 해서 오기",
+    "dueDate": "2026-12-18",
+    "assignedAt": "2026-12-17T08:50:23.525Z",
+    "batchId": "t_mxrbk0it",
+    "repeat": null,
+    "fromLesson": "lesson_1797413271472_buo5hu"
   }
 ]

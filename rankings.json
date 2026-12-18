@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T11:09:59.214Z",
+  "generatedAt": "2026-12-18T05:14:20.523Z",
   "studentCount": 19,
   "rankings": [
     {
@@ -193,10 +193,10 @@
     {
       "id": "s_1796024689212_wvwzin",
       "name": "김연주",
-      "totalSec": 2992,
-      "weekSec": 2992,
-      "monthSec": 2992,
-      "recent3mSec": 2992,
+      "totalSec": 6736,
+      "weekSec": 6736,
+      "monthSec": 6736,
+      "recent3mSec": 6736,
       "streak": 1,
       "nickname": "",
       "publicNickname": false

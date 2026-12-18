@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T08:07:46.266Z",
+  "generatedAt": "2026-12-18T10:09:59.707Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -44,12 +44,6 @@
       },
       "noteStages": null,
       "missed": [
-        {
-          "date": "2026-12-18",
-          "kind": "과제",
-          "title": "연습문제 마무리 해서 오기",
-          "reason": "학교 행사로 결석"
-        },
         {
           "date": "2026-12-16",
           "kind": "과제",

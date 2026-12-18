@@ -1437,5 +1437,16 @@
     "updatedAt": "2026-12-16T11:04:14.825Z",
     "taskBatchId": "t_mxq0wauh",
     "studentNotes": []
+  },
+  {
+    "id": "lesson_1797580754911_7gcmoz",
+    "classId": "cls_1780309370989_i1lo00",
+    "date": "2026-12-18",
+    "content": "6단원 이차방정식과 이차함수( ~ 74쪽)",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-18T07:59:14.911Z",
+    "updatedAt": "2026-12-18T07:59:14.911Z"
   }
 ]

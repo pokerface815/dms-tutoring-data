@@ -1,13 +1,45 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T04:51:42.427Z",
+  "generatedAt": "2026-12-18T07:55:36.142Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
     "name": "서준우",
-    "grade": "중2"
+    "grade": "중3"
   },
   "months": [
+    {
+      "ym": "2026-12",
+      "label": "2026년 12월",
+      "lessons": [
+        {
+          "date": "2026-12-14",
+          "weekday": "월",
+          "className": "서준우 개별",
+          "content": "이차방정식과 이차함수",
+          "task": "6단원 이차방정식과 이차함수 마무리",
+          "taskDue": "2026-12-16",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        }
+      ],
+      "completionRate": {
+        "done": 0,
+        "total": 1,
+        "percent": 0
+      },
+      "noteStages": null,
+      "missed": [
+        {
+          "date": "2026-12-16",
+          "kind": "과제",
+          "title": "6단원 이차방정식과 이차함수 마무리",
+          "reason": "독감"
+        }
+      ]
+    },
     {
       "ym": "2026-11",
       "label": "2026년 11월",
@@ -24,7 +56,9 @@
             {
               "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 11/1(일))",
               "dueDate": "2026-11-01",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -35,7 +69,15 @@
         "total": 1,
         "percent": 0
       },
-      "noteStages": null
+      "noteStages": null,
+      "missed": [
+        {
+          "date": "2026-11-01",
+          "kind": "과제",
+          "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 11/1(일))",
+          "reason": ""
+        }
+      ]
     },
     {
       "ym": "2026-10",
@@ -53,7 +95,9 @@
             {
               "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/29(목))",
               "dueDate": "2026-10-29",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -70,7 +114,9 @@
             {
               "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/27(화))",
               "dueDate": "2026-10-27",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -87,7 +133,9 @@
             {
               "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/25(일))",
               "dueDate": "2026-10-25",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -104,7 +152,9 @@
             {
               "title": "주간테스트 오답문항 풀어서 올리기",
               "dueDate": "2026-10-25",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -121,7 +171,9 @@
             {
               "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/22(목))",
               "dueDate": "2026-10-22",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -138,7 +190,9 @@
             {
               "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/20(화))",
               "dueDate": "2026-10-20",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -155,7 +209,9 @@
             {
               "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/18(일))",
               "dueDate": "2026-10-18",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -166,7 +222,27 @@
         "total": 7,
         "percent": 29
       },
-      "noteStages": null
+      "noteStages": null,
+      "missed": [
+        {
+          "date": "2026-10-29",
+          "kind": "과제",
+          "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/29(목))",
+          "reason": ""
+        },
+        {
+          "date": "2026-10-25",
+          "kind": "과제",
+          "title": "RPM 2장씩 풀어서 오답 수정해서 사진 보내기(제출일 10/25(일))",
+          "reason": ""
+        },
+        {
+          "date": "2026-10-25",
+          "kind": "과제",
+          "title": "주간테스트 오답문항 풀어서 올리기",
+          "reason": ""
+        }
+      ]
     },
     {
       "ym": "2026-08",
@@ -184,7 +260,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/29(토))",
               "dueDate": "2026-08-29",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -201,7 +279,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/27(목))",
               "dueDate": "2026-08-27",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -218,7 +298,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/25(화))",
               "dueDate": "2026-08-25",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -235,7 +317,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/22(토))",
               "dueDate": "2026-08-22",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -252,7 +336,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/20(목))",
               "dueDate": "2026-08-20",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -281,7 +367,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/18(화))",
               "dueDate": "2026-08-18",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -298,7 +386,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/15(토))",
               "dueDate": "2026-08-15",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -315,7 +405,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/13(목))",
               "dueDate": "2026-08-13",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -344,7 +436,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/11(화))",
               "dueDate": "2026-08-11",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -361,7 +455,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/8(토))",
               "dueDate": "2026-08-08",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -379,7 +475,9 @@
             {
               "title": "RPM 공통수학1 매일 2장씩(제출일 8/7(금))",
               "dueDate": "2026-08-07",
-              "isConfirmed": false
+              "isConfirmed": false,
+              "missed": true,
+              "missReason": ""
             }
           ],
           "hasLesson": true
@@ -390,7 +488,45 @@
         "total": 11,
         "percent": 45
       },
-      "noteStages": null
+      "noteStages": null,
+      "missed": [
+        {
+          "date": "2026-08-27",
+          "kind": "과제",
+          "title": "RPM 공통수학1 매일 2장씩(제출일 8/27(목))",
+          "reason": ""
+        },
+        {
+          "date": "2026-08-18",
+          "kind": "과제",
+          "title": "RPM 공통수학1 매일 2장씩(제출일 8/18(화))",
+          "reason": ""
+        },
+        {
+          "date": "2026-08-15",
+          "kind": "과제",
+          "title": "RPM 공통수학1 매일 2장씩(제출일 8/15(토))",
+          "reason": ""
+        },
+        {
+          "date": "2026-08-13",
+          "kind": "과제",
+          "title": "RPM 공통수학1 매일 2장씩(제출일 8/13(목))",
+          "reason": ""
+        },
+        {
+          "date": "2026-08-08",
+          "kind": "과제",
+          "title": "RPM 공통수학1 매일 2장씩(제출일 8/8(토))",
+          "reason": ""
+        },
+        {
+          "date": "2026-08-07",
+          "kind": "과제",
+          "title": "RPM 공통수학1 매일 2장씩(제출일 8/7(금))",
+          "reason": ""
+        }
+      ]
     },
     {
       "ym": "2026-07",
@@ -482,7 +618,8 @@
         }
       ],
       "completionRate": null,
-      "noteStages": null
+      "noteStages": null,
+      "missed": []
     },
     {
       "ym": "2026-06",
@@ -549,7 +686,9 @@
             {
               "title": "일품 91쪽까지",
               "dueDate": "2026-06-05",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": true
@@ -560,7 +699,15 @@
         "total": 2,
         "percent": 50
       },
-      "noteStages": null
+      "noteStages": null,
+      "missed": [
+        {
+          "date": "2026-06-10",
+          "kind": "과제",
+          "title": "일품 4장 풀기",
+          "reason": ""
+        }
+      ]
     },
     {
       "ym": "2026-05",
@@ -578,7 +725,9 @@
             {
               "title": "일품 10장",
               "dueDate": "2026-05-31",
-              "isConfirmed": true
+              "isConfirmed": true,
+              "missed": false,
+              "missReason": ""
             }
           ],
           "hasLesson": false
@@ -589,7 +738,8 @@
         "total": 1,
         "percent": 100
       },
-      "noteStages": null
+      "noteStages": null,
+      "missed": []
     }
   ],
   "tests": [
@@ -619,15 +769,15 @@
   "academyEvents": [
     {
       "id": "ae_1783415129025_5edyn",
-      "type": "closed",
       "date": "2026-08-01",
-      "endDate": "2026-08-05",
+      "type": "closed",
       "title": "학원 방학",
-      "content": "",
+      "images": [],
       "target": {
         "kind": "all"
       },
-      "images": [],
+      "content": "",
+      "endDate": "2026-08-05",
       "createdAt": "2026-07-07T09:05:29.025Z",
       "updatedAt": "2026-07-07T09:38:04.506Z"
     }

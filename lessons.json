@@ -1363,79 +1363,79 @@
     "taskBatchId": null,
     "studentNotes": [
       {
-        "studentId": "s_1780633652940_9hqjzx",
-        "note": "다음 주 화, 목 중에 추가 보강"
+        "note": "다음 주 화, 목 중에 추가 보강",
+        "studentId": "s_1780633652940_9hqjzx"
       },
       {
-        "studentId": "s_1780314459772_frngyj",
-        "note": "아프다고 해서 오늘은 1시간만 하고, 월요일에 좀 더 하기로 함."
+        "note": "아프다고 해서 오늘은 1시간만 하고, 월요일에 좀 더 하기로 함.",
+        "studentId": "s_1780314459772_frngyj"
       }
     ]
   },
   {
     "id": "lesson_1797246737425_aqnnbg",
-    "classId": "cls_1796534800258_7k5t3h",
     "date": "2026-12-14",
+    "classId": "cls_1796534800258_7k5t3h",
     "content": "i의 거듭제곱, 음수 제곱근의 성질",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxn6axw1",
     "createdAt": "2026-12-14T11:12:17.425Z",
-    "updatedAt": "2026-12-14T11:12:17.425Z"
+    "important": false,
+    "updatedAt": "2026-12-14T11:12:17.425Z",
+    "taskBatchId": "t_mxn6axw1",
+    "studentNotes": []
   },
   {
     "id": "lesson_1797246836736_wmgii3",
-    "classId": "cls_1780309370989_i1lo00",
     "date": "2026-12-14",
+    "classId": "cls_1780309370989_i1lo00",
     "content": "이차방정식과 이차함수",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxn6d2io",
     "createdAt": "2026-12-14T11:13:56.736Z",
-    "updatedAt": "2026-12-14T11:13:56.736Z"
+    "important": false,
+    "updatedAt": "2026-12-14T11:13:56.736Z",
+    "taskBatchId": "t_mxn6d2io",
+    "studentNotes": []
   },
   {
     "id": "lesson_1797246946270_xkopt7",
-    "classId": "cls_1796569327103_swibug",
     "date": "2026-12-14",
+    "classId": "cls_1796569327103_swibug",
     "content": "도형의 방정식 유형편 질문 및 마무리\n집합 영상으로 보고 온 부분 추가 설명",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxn6ff1a",
     "createdAt": "2026-12-14T11:15:46.270Z",
-    "updatedAt": "2026-12-14T11:15:46.270Z"
+    "important": false,
+    "updatedAt": "2026-12-14T11:15:46.270Z",
+    "taskBatchId": "t_mxn6ff1a",
+    "studentNotes": []
   },
   {
     "id": "lesson_1797328735465_jprmj9",
-    "classId": "cls_1796569386701_jegg7i",
     "date": "2026-12-15",
+    "classId": "cls_1796569386701_jegg7i",
     "content": "기말고사 대비 마무리",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": null,
     "createdAt": "2026-12-15T09:58:55.465Z",
-    "updatedAt": "2026-12-15T09:58:55.465Z"
+    "important": false,
+    "updatedAt": "2026-12-15T09:58:55.465Z",
+    "taskBatchId": null,
+    "studentNotes": []
   },
   {
     "id": "lesson_1797413271472_buo5hu",
-    "classId": "cls_1796534800258_7k5t3h",
     "date": "2026-12-16",
+    "classId": "cls_1796534800258_7k5t3h",
     "content": "복소수 단원 연습문제 풀이",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxrbk0it",
     "createdAt": "2026-12-16T09:27:51.472Z",
-    "updatedAt": "2026-12-17T08:50:23.525Z"
+    "important": false,
+    "updatedAt": "2026-12-17T08:50:23.525Z",
+    "taskBatchId": "t_mxrbk0it",
+    "studentNotes": []
   },
   {
     "id": "lesson_1797419054825_2fsp1e",
-    "classId": "cls_1796569327103_swibug",
     "date": "2026-12-16",
+    "classId": "cls_1796569327103_swibug",
     "content": "집합의 연산",
-    "studentNotes": [],
-    "important": false,
-    "taskBatchId": "t_mxq0wauh",
     "createdAt": "2026-12-16T11:04:14.825Z",
-    "updatedAt": "2026-12-16T11:04:14.825Z"
+    "important": false,
+    "updatedAt": "2026-12-16T11:04:14.825Z",
+    "taskBatchId": "t_mxq0wauh",
+    "studentNotes": []
   }
 ]

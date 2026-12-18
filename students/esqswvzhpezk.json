@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T11:09:42.736Z",
+  "generatedAt": "2026-12-18T05:14:06.974Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -17,7 +17,7 @@
     ],
     "name": "김연주",
     "school": "지산중",
-    "grade": "중3",
+    "grade": "고1",
     "class": "",
     "showMakeNote": true
   },
@@ -43,11 +43,32 @@
       "startedAt": 1797177293638,
       "reflection": "",
       "autoRecorded": true
+    },
+    {
+      "id": "effort_mxs8gjclh9z",
+      "method": "강의 시청",
+      "content": "12시 30분 수업 - 공통수학2 (26년 7월 ~ ) — 121~131쪽 집합의 연산법칙 + 유한집합의 원소의 개수",
+      "seconds": 3744,
+      "subject": "공통수학2",
+      "createdAt": "2026-12-18T00:11:28.629Z",
+      "startedAt": 1797552579254,
+      "reflection": "",
+      "autoRecorded": true
     }
   ],
   "syncedEffortDeletedIds": null,
   "syncedLectureWatch": {
     "videos": {
+      "B7g9lGH38_k": {
+        "lectureId": "lec_mrg7ztilap8",
+        "videoTitle": "121~131쪽 집합의 연산법칙 + 유한집합의 원소의 개수",
+        "watchedSec": 3744,
+        "durationSec": 4686,
+        "lastPosition": 4685,
+        "lectureTitle": "12시 30분 수업 - 공통수학2 (26년 7월 ~ )",
+        "sessionCount": 1,
+        "lastWatchedAt": "2026-12-18T03:53:32.088Z"
+      },
       "UAwWqGoqdYs": {
         "lectureId": "lec_mrg7ztilap8",
         "videoTitle": "107~114쪽 유한집합의 원소의 개수, 집합 사이의 포함관계, 부분집합의 개수",
@@ -63,9 +84,9 @@
         "videoTitle": "97~106쪽 직선에 대한 대칭이동, 집합의 뜻과 표현",
         "watchedSec": 809,
         "durationSec": 4179,
-        "lastPosition": 1,
+        "lastPosition": 2882,
         "lectureTitle": "12시 30분 수업 - 공통수학2 (26년 7월 ~ )",
-        "sessionCount": 4,
+        "sessionCount": 3,
         "lastWatchedAt": "2026-12-13T15:53:29.648Z"
       }
     },
@@ -76,6 +97,9 @@
       "2026-12-14": {
         "UAwWqGoqdYs": 2189,
         "X9rTcY67qnM": 803
+      },
+      "2026-12-18": {
+        "B7g9lGH38_k": 3744
       }
     }
   },
@@ -105,6 +129,10 @@
     "task_1796986479863_e6a675__1": {
       "confirmed": true,
       "confirmedAt": "2026-12-14T11:09:36.709Z"
+    },
+    "task_1797246946270_3a0f7x__1": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-16T09:28:03.181Z"
     }
   },
   "tasks": [
@@ -131,6 +159,22 @@
       "dueDate": "2026-12-14",
       "isRepeat": false,
       "assignedAt": "2026-12-11T10:54:39.863Z"
+    },
+    {
+      "assignmentId": "task_1797246946270_3a0f7x",
+      "round": 1,
+      "title": "유형편 집합 42~45쪽 풀기",
+      "dueDate": "2026-12-16",
+      "isRepeat": false,
+      "assignedAt": "2026-12-14T11:15:46.270Z"
+    },
+    {
+      "assignmentId": "task_1797419054825_nj9bzr",
+      "round": 1,
+      "title": "유형편 46~48쪽 풀기 + 강의 영상 \"집합의 연산법칙\" 듣고 개념편 풀기",
+      "dueDate": "2026-12-18",
+      "isRepeat": false,
+      "assignedAt": "2026-12-16T11:04:14.825Z"
     }
   ],
   "pendingSchedule": [],
@@ -152,6 +196,18 @@
       "title": "집합 영상 2개 보고 오기",
       "assignedAt": "2026-12-11T10:54:39.863Z",
       "dueDate": "2026-12-14"
+    },
+    {
+      "assignmentId": "task_1797246946270_3a0f7x",
+      "title": "유형편 집합 42~45쪽 풀기",
+      "assignedAt": "2026-12-14T11:15:46.270Z",
+      "dueDate": "2026-12-16"
+    },
+    {
+      "assignmentId": "task_1797419054825_nj9bzr",
+      "title": "유형편 46~48쪽 풀기 + 강의 영상 \"집합의 연산법칙\" 듣고 개념편 풀기",
+      "assignedAt": "2026-12-16T11:04:14.825Z",
+      "dueDate": "2026-12-18"
     }
   ],
   "myGrades": []

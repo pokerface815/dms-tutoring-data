@@ -13,7 +13,7 @@
     "memo": "",
     "name": "송유림",
     "class": "토,일 6시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "숭일고",
     "classes": [
       "cls_1780310095581_j36rd5"
@@ -49,7 +49,7 @@
     "memo": "",
     "name": "김채린",
     "class": "토,일 6시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "숭일고",
     "classes": [
       "cls_1780310095581_j36rd5"
@@ -85,7 +85,7 @@
     "memo": "",
     "name": "김규림",
     "class": "토,일 6시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "중앙여고",
     "classes": [
       "cls_1780310095581_j36rd5"
@@ -121,7 +121,7 @@
     "memo": "",
     "name": "박다윤",
     "class": "토,일 6시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "경신여고",
     "classes": [
       "cls_1780310095581_j36rd5"
@@ -157,7 +157,7 @@
     "memo": "",
     "name": "조예나",
     "class": "개별수업",
-    "grade": "고2",
+    "grade": "고3",
     "school": "문정여고",
     "classes": [
       "cls_1780310883451_eliu81"
@@ -193,7 +193,7 @@
     "memo": "",
     "name": "이경주",
     "class": "토,일 4시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "국제고",
     "classes": [
       "cls_1780310061018_vay6zf"
@@ -229,7 +229,7 @@
     "memo": "",
     "name": "박다인",
     "class": "토,일 6시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "국제고",
     "classes": [
       "cls_1780310095581_j36rd5"
@@ -265,7 +265,7 @@
     "memo": "",
     "name": "서은영",
     "class": "토,일 2시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "경신여고",
     "classes": [
       "cls_1780310019938_5xpe6o"
@@ -301,7 +301,7 @@
     "memo": "",
     "name": "김시현",
     "class": "토,일 4시",
-    "grade": "고2",
+    "grade": "고3",
     "school": "국제고",
     "classes": [
       "cls_1780310061018_vay6zf"
@@ -333,7 +333,7 @@
     "memo": "",
     "name": "서준우",
     "class": "고등선행",
-    "grade": "중2",
+    "grade": "중3",
     "school": "살레시오중",
     "classes": [
       "cls_1780309370989_i1lo00"
@@ -405,7 +405,7 @@
     ],
     "memo": "",
     "name": "고승민",
-    "grade": "중3",
+    "grade": "고1",
     "school": "",
     "classes": [
       "cls_1780311125071_i1638e",
@@ -442,7 +442,7 @@
     ],
     "memo": "",
     "name": "박은준",
-    "grade": "중3",
+    "grade": "고1",
     "school": "살레시오중",
     "classes": [
       "cls_1780311125071_i1638e",
@@ -488,7 +488,7 @@
     ],
     "memo": "",
     "name": "송린우",
-    "grade": "고2",
+    "grade": "고3",
     "school": "경신여고",
     "classes": [
       "cls_1780310019938_5xpe6o"
@@ -523,7 +523,7 @@
     ],
     "memo": "",
     "name": "정찬영",
-    "grade": "고2",
+    "grade": "고3",
     "school": "인성고",
     "classes": [
       "cls_1780310019938_5xpe6o"
@@ -558,7 +558,7 @@
     ],
     "memo": "",
     "name": "장하늘",
-    "grade": "고1",
+    "grade": "고2",
     "school": "경신여고",
     "classes": [
       "cls_1790074357169_fmjal9"
@@ -589,7 +589,7 @@
     ],
     "memo": "",
     "name": "이채윤",
-    "grade": "중2",
+    "grade": "중3",
     "school": "문화중",
     "classes": [
       "cls_1796569386701_jegg7i"
@@ -620,7 +620,7 @@
     ],
     "memo": "",
     "name": "김연주",
-    "grade": "중3",
+    "grade": "고1",
     "school": "지산중",
     "classes": [
       "cls_1796569327103_swibug"
@@ -651,7 +651,7 @@
     ],
     "memo": "",
     "name": "이도겸",
-    "grade": "중3",
+    "grade": "고1",
     "school": "",
     "classes": [
       "cls_1780311125071_i1638e",

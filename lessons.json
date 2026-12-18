@@ -1448,5 +1448,16 @@
     "taskBatchId": null,
     "createdAt": "2026-12-18T07:59:14.911Z",
     "updatedAt": "2026-12-18T07:59:14.911Z"
+  },
+  {
+    "id": "lesson_1797580894874_uhn1ai",
+    "classId": "cls_1796569327103_swibug",
+    "date": "2026-12-18",
+    "content": "집합의 연산법칙(영상부분 질문 + 추가 문제 풀이)",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": null,
+    "createdAt": "2026-12-18T08:01:34.874Z",
+    "updatedAt": "2026-12-18T08:01:34.874Z"
   }
 ]

@@ -659,24 +659,24 @@
     ],
     "pageCode": "sujrjyha99fe",
     "parentPhone": "010-8285-1560",
+    "classHistory": [
+      {
+        "to": null,
+        "from": "",
+        "classId": "cls_1780311125071_i1638e"
+      },
+      {
+        "to": null,
+        "from": "2026-12-14",
+        "classId": "cls_1796534800258_7k5t3h"
+      }
+    ],
     "notifyParent": true,
     "showMakeNote": true,
     "studentPhone": "010-4475-1560",
     "notifyStudent": true,
     "showNoteStages": true,
     "showTestResults": true,
-    "showCompletionRate": true,
-    "classHistory": [
-      {
-        "classId": "cls_1780311125071_i1638e",
-        "from": "",
-        "to": null
-      },
-      {
-        "classId": "cls_1796534800258_7k5t3h",
-        "from": "2026-12-14",
-        "to": null
-      }
-    ]
+    "showCompletionRate": true
   }
 ]

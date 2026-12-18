@@ -4472,5 +4472,16 @@
     "studentId": "s_1780314459772_hl9biz",
     "assignedAt": "2026-12-17T08:50:23.525Z",
     "fromLesson": "lesson_1797413271472_buo5hu"
+  },
+  {
+    "id": "task_1797588110252_tl2hpa",
+    "type": "task",
+    "studentId": "s_1796024689212_wvwzin",
+    "title": "유형편 51쪽 36번까지 풀기 + 유한집합의 원소의 개수 강의 들어오기",
+    "dueDate": "2026-12-21",
+    "assignedAt": "2026-12-18T10:01:50.252Z",
+    "batchId": "t_mxstjquk",
+    "repeat": null,
+    "fromLesson": "lesson_1797580894874_uhn1ai"
   }
 ]

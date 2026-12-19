@@ -4493,5 +4493,38 @@
     "assignedAt": "2026-12-19T01:45:17.185Z",
     "batchId": "t_mxtr911d",
     "repeat": null
+  },
+  {
+    "id": "task_1797644757900_dc9u5o",
+    "type": "task",
+    "studentId": "s_1780314459772_frngyj",
+    "title": "129쪽까지 교재 풀어오기",
+    "dueDate": "2026-12-21",
+    "assignedAt": "2026-12-19T01:45:57.900Z",
+    "batchId": "t_mxtr9wgc",
+    "repeat": null,
+    "fromLesson": "lesson_1797644757900_lmenoq"
+  },
+  {
+    "id": "task_1797644757900_6moy4n",
+    "type": "task",
+    "studentId": "s_1780633652940_9hqjzx",
+    "title": "129쪽까지 교재 풀어오기",
+    "dueDate": "2026-12-21",
+    "assignedAt": "2026-12-19T01:45:57.900Z",
+    "batchId": "t_mxtr9wgc",
+    "repeat": null,
+    "fromLesson": "lesson_1797644757900_lmenoq"
+  },
+  {
+    "id": "task_1797644757900_f78xk8",
+    "type": "task",
+    "studentId": "s_1780314459772_hl9biz",
+    "title": "129쪽까지 교재 풀어오기",
+    "dueDate": "2026-12-21",
+    "assignedAt": "2026-12-19T01:45:57.900Z",
+    "batchId": "t_mxtr9wgc",
+    "repeat": null,
+    "fromLesson": "lesson_1797644757900_lmenoq"
   }
 ]

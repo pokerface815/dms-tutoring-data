@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T10:09:58.340Z",
+  "generatedAt": "2026-12-19T01:40:57.073Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -52,6 +52,13 @@
       "confirmed": false,
       "confirmedAt": null,
       "missReason": "학교 행사로 결석"
+    },
+    "task_1797497423525_2rjhxx__1": {
+      "comment": "풀이가 없는 문제들은 뭐냐?",
+      "commentAt": "2026-12-19T01:40:51.145Z",
+      "confirmed": false,
+      "confirmedAt": null,
+      "resubmitRequestedAt": "2026-12-19T01:40:51.149Z"
     }
   },
   "tasks": [

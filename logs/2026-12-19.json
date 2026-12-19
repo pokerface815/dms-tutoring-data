@@ -1,0 +1,34 @@
+[
+  {
+    "run_at": "2026-12-19T16:00:32.065259+09:00",
+    "dry_run": false,
+    "test_mode": false,
+    "summary": {
+      "sent": 2,
+      "failed": 0,
+      "total": 2
+    },
+    "entries": [
+      {
+        "student_id": "s_1780314459772_hl9biz",
+        "student_name": "이도겸",
+        "category": "task",
+        "recipient_type": "student",
+        "to_number_masked": "010-****-1560",
+        "text_length": 28,
+        "dry_run": false,
+        "result": "sent"
+      },
+      {
+        "student_id": "s_1780314459772_hl9biz",
+        "student_name": "이도겸",
+        "category": "task",
+        "recipient_type": "parent",
+        "to_number_masked": "010-****-1560",
+        "text_length": 57,
+        "dry_run": false,
+        "result": "sent"
+      }
+    ]
+  }
+]

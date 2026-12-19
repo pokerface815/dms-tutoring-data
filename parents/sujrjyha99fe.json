@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T01:40:58.230Z",
+  "generatedAt": "2026-12-19T01:47:11.506Z",
   "showCompletionRate": true,
   "showNoteStages": true,
   "student": {
@@ -12,6 +12,37 @@
       "ym": "2026-12",
       "label": "2026년 12월",
       "lessons": [
+        {
+          "date": "2026-12-19",
+          "weekday": "토",
+          "className": "",
+          "content": "",
+          "task": "",
+          "taskDue": "",
+          "myNote": "",
+          "extraAssignments": [
+            {
+              "title": "금요일 수업 영상 시청하기",
+              "dueDate": "2026-12-20",
+              "isConfirmed": false,
+              "missed": false,
+              "missReason": ""
+            }
+          ],
+          "hasLesson": false
+        },
+        {
+          "date": "2026-12-18",
+          "weekday": "금",
+          "className": "월,수,금_5시 중3",
+          "content": "119~129쪽 이차방정식",
+          "task": "129쪽까지 교재 풀어오기",
+          "taskDue": "2026-12-21",
+          "myNote": "",
+          "important": false,
+          "extraAssignments": [],
+          "hasLesson": true
+        },
         {
           "date": "2026-12-16",
           "weekday": "수",

@@ -1459,5 +1459,16 @@
     "taskBatchId": "t_mxstjquk",
     "createdAt": "2026-12-18T08:01:34.874Z",
     "updatedAt": "2026-12-18T10:01:50.252Z"
+  },
+  {
+    "id": "lesson_1797644757900_lmenoq",
+    "classId": "cls_1796534800258_7k5t3h",
+    "date": "2026-12-18",
+    "content": "119~129쪽 이차방정식",
+    "studentNotes": [],
+    "important": false,
+    "taskBatchId": "t_mxtr9wgc",
+    "createdAt": "2026-12-19T01:45:57.900Z",
+    "updatedAt": "2026-12-19T01:45:57.900Z"
   }
 ]

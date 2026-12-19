@@ -4483,5 +4483,15 @@
     "batchId": "t_mxstjquk",
     "repeat": null,
     "fromLesson": "lesson_1797580894874_uhn1ai"
+  },
+  {
+    "id": "task_1797644717185_8qau0x",
+    "type": "task",
+    "studentId": "s_1780314459772_hl9biz",
+    "title": "금요일 수업 영상 시청하기",
+    "dueDate": "2026-12-20",
+    "assignedAt": "2026-12-19T01:45:17.185Z",
+    "batchId": "t_mxtr911d",
+    "repeat": null
   }
 ]

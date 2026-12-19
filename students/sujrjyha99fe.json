@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T01:40:57.073Z",
+  "generatedAt": "2026-12-19T01:47:10.127Z",
   "branding": {
     "name": "문대승 수학학원",
     "logoUrl": "https://lmovapwsusqzwwgbdfti.supabase.co/storage/v1/object/public/branding/logo_683f60e7-3ae3-4fbd-bbf6-962044edac32_1793720290129.webp"
@@ -52,13 +52,6 @@
       "confirmed": false,
       "confirmedAt": null,
       "missReason": "학교 행사로 결석"
-    },
-    "task_1797497423525_2rjhxx__1": {
-      "comment": "풀이가 없는 문제들은 뭐냐?",
-      "commentAt": "2026-12-19T01:40:51.145Z",
-      "confirmed": false,
-      "confirmedAt": null,
-      "resubmitRequestedAt": "2026-12-19T01:40:51.149Z"
     }
   },
   "tasks": [
@@ -93,6 +86,22 @@
       "dueDate": "2026-12-18",
       "isRepeat": false,
       "assignedAt": "2026-12-17T08:50:23.525Z"
+    },
+    {
+      "assignmentId": "task_1797644717185_8qau0x",
+      "round": 1,
+      "title": "금요일 수업 영상 시청하기",
+      "dueDate": "2026-12-20",
+      "isRepeat": false,
+      "assignedAt": "2026-12-19T01:45:17.185Z"
+    },
+    {
+      "assignmentId": "task_1797644757900_f78xk8",
+      "round": 1,
+      "title": "129쪽까지 교재 풀어오기",
+      "dueDate": "2026-12-21",
+      "isRepeat": false,
+      "assignedAt": "2026-12-19T01:45:57.900Z"
     }
   ],
   "pendingSchedule": [],
@@ -120,6 +129,18 @@
       "title": "연습문제 마무리 해서 오기",
       "assignedAt": "2026-12-17T08:50:23.525Z",
       "dueDate": "2026-12-18"
+    },
+    {
+      "assignmentId": "task_1797644717185_8qau0x",
+      "title": "금요일 수업 영상 시청하기",
+      "assignedAt": "2026-12-19T01:45:17.185Z",
+      "dueDate": "2026-12-20"
+    },
+    {
+      "assignmentId": "task_1797644757900_f78xk8",
+      "title": "129쪽까지 교재 풀어오기",
+      "assignedAt": "2026-12-19T01:45:57.900Z",
+      "dueDate": "2026-12-21"
     }
   ],
   "myGrades": []
